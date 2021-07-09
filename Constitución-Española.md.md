@@ -1,11 +1,12 @@
 ## Constitución Española.
 
-
             - «BOE» núm. 311, de 29 de diciembre de Cortes Generales
                - Referencia: BOE-A-1978-
-      - Preámbulo................................................................ ÍNDICE
+
+
+      - Preámbulo
 - TÍTULO PRELIMINAR
-- TÍTULO I. De los derechos y deberes fundamentales
+- **TÍTULO I. De los derechos y deberes fundamentales** [link](#titulo-i-de-los-derechos-y-deberes-fundamentales-arts-10-al-55)
    - CAPÍTULO PRIMERO. De los españoles y los extranjeros
    - CAPÍTULO SEGUNDO. Derechos y libertades
          - Sección 1.ª De los derechos fundamentales y de las libertades públicas
@@ -13,21 +14,21 @@
    - CAPÍTULO TERCERO. De los principios rectores de la política social y económica
    - CAPÍTULO CUARTO. De las garantías de las libertades y derechos fundamentales
    - CAPÍTULO QUINTO. De la suspensión de los derechos y libertades
-- TÍTULO II. De la Corona
-- TÍTULO III. De las Cortes Generales
+- **TÍTULO II. De la Corona** [link](#titulo-ii-de-la-corona)
+- **TÍTULO III. De las Cortes Generales**
    - CAPÍTULO PRIMERO. De las Cámaras
    - CAPÍTULO SEGUNDO. De la elaboración de las leyes
    - CAPÍTULO TERCERO. De los Tratados Internacionales.
-- TÍTULO IV. Del Gobierno y de la Administración
-- TÍTULO V. De las relaciones entre el Gobierno y las Cortes Generales
-- TÍTULO VI. Del Poder Judicial
-- TÍTULO VII. Economía y Hacienda
-- TÍTULO VIII. De la Organización Territorial del Estado
+- **TÍTULO IV. Del Gobierno y de la Administración**
+- **TÍTULO V. De las relaciones entre el Gobierno y las Cortes Generales**
+- **TÍTULO VI. Del Poder Judicial**
+- **TÍTULO VII. Economía y Hacienda**
+- **TÍTULO VIII. De la Organización Territorial del Estado**
    - CAPÍTULO PRIMERO. Principios generales
    - CAPÍTULO SEGUNDO. De la Administración Local
    - CAPÍTULO TERCERO. De las Comunidades Autónomas
-- TÍTULO IX. Del Tribunal Constitucional
-- TÍTULO X. De la reforma constitucional
+- **TÍTULO IX. Del Tribunal Constitucional**
+- **TÍTULO X. De la reforma constitucional**
    - DISPOSICIONES ADICIONALES
    - DISPOSICIONES TRANSITORIAS
    - DISPOSICION DEROGATORIA
@@ -38,13 +39,8 @@
 TEXTO CONSOLIDADO
 Última modificación: 27 de septiembre de 2011
 ```
-###### DON JUAN CARLOS I, REY DE ESPAÑA, A TODOS LOS QUE LA PRESENTE VIEREN
-
-###### Y ENTENDIEREN,
-
-###### SABED: QUE LAS CORTES HAN APROBADO Y EL PUEBLO ESPAÑOL RATIFICADO
-
-###### LA SIGUIENTE CONSTITUCIÓN:
+###### DON JUAN CARLOS I, REY DE ESPAÑA, A TODOS LOS QUE LA PRESENTE VIEREN Y ENTENDIEREN, SABED: 
+###### QUE LAS CORTES HAN APROBADO Y EL PUEBLO ESPAÑOL RATIFICADO LA SIGUIENTE CONSTITUCIÓN:
 
 ###### PREÁMBULO
 
@@ -143,7 +139,7 @@ de las normas, la irretroactividad de las disposiciones sancionadoras no favorab
 restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción
 de la arbitrariedad de los poderes públicos.
 
-## TÍTULO I. De los derechos y deberes fundamentales........................................
+## TITULO I. De los derechos y deberes fundamentales (Arts. 10 al 55)
 
 **Artículo 10.**
 
@@ -632,7 +628,7 @@ La utilización injustificada o abusiva de las facultades reconocidas en dicha l
 producirá responsabilidad penal, como violación de los derechos y libertades reconocidos
 por las leyes.
 
-## TÍTULO II. De la Corona..........................................................
+## TITULO II. De la Corona
 
 **Artículo 56.**
 
