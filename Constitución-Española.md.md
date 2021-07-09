@@ -9,8 +9,8 @@
 - **TÍTULO I. De los derechos y deberes fundamentales** [link](#titulo-i-de-los-derechos-y-deberes-fundamentales-arts-10-al-55)
    - CAPÍTULO PRIMERO. De los españoles y los extranjeros
    - CAPÍTULO SEGUNDO. Derechos y libertades
-         - Sección 1.ª De los derechos fundamentales y de las libertades públicas
-         - Sección 2.ª De los derechos y deberes de los ciudadanos
+        * Sección 1.ª De los derechos fundamentales y de las libertades públicas
+        * Sección 2.ª De los derechos y deberes de los ciudadanos
    - CAPÍTULO TERCERO. De los principios rectores de la política social y económica
    - CAPÍTULO CUARTO. De las garantías de las libertades y derechos fundamentales
    - CAPÍTULO QUINTO. De la suspensión de los derechos y libertades
