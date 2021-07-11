@@ -1,4 +1,4 @@
-![AGE](https://es.wikipedia.org/wiki/Administraci%C3%B3n_General_del_Estado#/media/Archivo:Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg/300px-Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg.png)
 # Programa Oposición TAI
 # Bloque 1
 <details>
