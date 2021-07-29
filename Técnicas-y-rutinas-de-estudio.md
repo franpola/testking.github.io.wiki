@@ -1,1 +1,1 @@
-[wikiHow](https://www.google.com/amp/s/www.wikihow.com/Study-for-Multiple-Choice-Exams%3famp=1)
+[Artículo relacionado wikiHow](https://www.google.com/amp/s/www.wikihow.com/Study-for-Multiple-Choice-Exams%3famp=1)
