@@ -11,4 +11,6 @@ Adicionalmente se pueden complementar las sesiones de estudio añadiendo premios
 
 - Después de leer esta ley o este tema me pongo una cancion que me gusta / me doy un paseo / me veo una serie..
 
+### Software y apps ###
+
 [Artículo relacionado wikiHow](https://www.google.com/amp/s/www.wikihow.com/Study-for-Multiple-Choice-Exams%3famp=1)
