@@ -4,7 +4,8 @@ Por suerte o por desgracia las oposiciones son muy de memorizar y si no se aplic
 
 Así que dicho esto podemos caracterizar el proceso en dos fases:
  - Cuando y que voy a estudiar
- - Planifica cuando te toca repasarlo.
+ - Tiempo de estudio.
+ - Planifica cuando te toca repasarlo. 
 
 Adicionalmente se pueden complementar las sesiones de estudio añadiendo premios o recompensas al completar el objetivo propuesto. Por ejemplo:
 
