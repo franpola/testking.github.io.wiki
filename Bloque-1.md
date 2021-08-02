@@ -224,3 +224,504 @@ d) En caso de autorización del titular, resolución judicial o flagrante delito
  <summary>Respuesta</summary> 
 d) En caso de autorización del titular, resolución judicial o flagrante delito. 
  </details>
+
+### ¿Cómo se denomina generalmente, al órgano de gobierno de la Comunidad Autónoma?
+
+A. Consejo.  
+B. Consejo de Gobierno.  
+C. Consejo ejecutivo  
+D. Consejo colegiado.  
+<details>
+     <summary>Respuesta</summary>
+
+B. Consejo de Gobierno. Es el máximo órgano ejecutivo colegiado de la Comunidad autónoma. Sus funciones son la administración civil, ejecución de las leyes y reglamentación
+</details>
+
+
+### El gobierno y la administración autónoma de las provincias estarán encomendados:  
+
+A) A Diputaciones u otras Corporaciones de carácter representativo.  
+B) A Diputaciones y Subdelegaciones del Gobierno.  
+C) A Diputaciones y a Mancomunidades de Municipios.  
+D) A Diputaciones y a Mancomunidades Provinciales.  
+<details>
+     <summary>Respuesta</summary>
+
+A) Título VIII. De la Organización Territorial del Estado. El Gobierno y la administración autónoma de las provincias estarán encomendados a Diputaciones u otras Corporaciones de carácter representativo.
+</details>
+
+### En qué casos los alcaldes podrán ser elegidos directamente por los ciudadanos:  
+
+A) Cuando así lo determine la diputación provincial.  
+B) Siempre son elegidos directamente por los ciudadanos.  
+C) En el Concejo Abierto.   
+D) Ninguna de las respuestas anteriores es correcta.  
+<details>
+     <summary>Respuesta</summary>
+
+C) En el Concejo Abierto.
+>  El régimen de concejo abierto es un sistema de organización municipal de España en el que pequeños municipios y las entidades de ámbito territorial inferior al municipio que no alcanzan un número significativo de habitantes se rigen por un sistema asambleario (la asamblea de vecinos) que hace las veces de pleno del ayuntamiento
+</details>
+
+### Quién podrá prever los supuestos, requisitos y términos en que las Comunidades Autónomas podrán celebrar convenios entre sí, para la gestión y prestación de servicios propios de las mismas:
+
+a) Una Ley Orgánica  
+B) Una Ley Ordinaria  
+C) Por Decreto-Ley  
+D) Su estatuto  
+<details>
+     <summary>Respuesta</summary>
+
+D) Su estatuto
+> Capítulo tercero. De las Comunidades Autónomas  
+> Artículo 145  
+> 1. En ningún caso se admitirá la federación de Comunidades Autónomas.  
+> 2. Los Estatutos podrán prever los supuestos, requisitos y términos en que las Comunidades Autónomas podrán celebrar convenios entre sí para la gestión y prestación de servicios propios de las mismas, así como el carácter y efectos de la correspondiente comunicación a las Cortes Generales. En los demás supuestos, los acuerdos de cooperación entre las Comunidades Autónomas necesitarán la autorización de las Cortes Generales.  
+</details>
+
+### ¿Qué plazo de tiempo debe transcurrir una vez constituidas las Comunidades Autónomas, para que estas puedan ampliar sucesivamente sus competencias?:
+
+a) Dos años
+b) Tres años
+c) Cuatro años
+d) Cinco años
+<details>
+     <summary>Respuesta</summary>
+
+d)
+> Transcurridos cinco años, y mediante la reforma de sus Estatutos, las Comunidades Autónomas podrán ampliar sucesivamente sus competencias dentro del marco establecido en el artículo 149.
+</details>
+
+6. La reforma de los Estatutos, requerirá, la aprobación por:  
+
+El Congreso de los Diputados  
+El Senado  
+Las Cortes Generales  
+El Gobierno  
+<details>
+     <summary>Respuesta</summary>
+
+3. Las Cortes Generales
+> La reforma de los Estatutos se ajustará al procedimiento establecido en los mismos y requerirá, en todo caso, la aprobación por las Cortes Generales, mediante ley orgánica
+
+</details>
+
+8. ¿Cuál de los siguientes territorios no podrán dotarse de un Estatuto de Autonomía?
+
+Los territorios no integrados en la organización provincial.
+Los territorios insulares.
+Los territorios con entidad provincial histórica.
+Los territorios limítrofes con características históricas, culturales, sociales y económicas  comunes.
+
+Art. 143.1 CE: "En el ejercicio del derecho a la autonomía reconocido en el artículo 2 de la 
+Constitución, las provincias
+limítrofes con características históricas, culturales y económicas comunes, los territorios 
+insulares y las provincias con entidad
+REGIONAL histórica podrán acceder a su autogobierno y constituirse en Comunidades Autónomas con 
+arreglo a lo previsto en
+este Título y en los respectivos Estatutos".
+
+9. La mayoría necesaria para aprobar la reforma de un Estatuto de Autonomía en el Senado es:
+
+1/3
+
+Simple
+Absoluta
+2/3
+
+10. En los municipios donde se dé el régimen del concejo abierto, ¿Quién elegirá al Alcalde?
+
+Los concejales
+
+Los concejales o vecinos
+
+Los vecinos
+
+Todas las anteriores son correctas
+
+11. Los recursos del Fondo de Compensación serán distribuidos entre las Comunidades Autónomas y las 
+provincias, en su
+caso, por:
+
+El propio Fondo.
+
+Las Cortes Generales.
+El Tribunal de Cuentas.
+El Gobierno de la Nación.
+
+12. ¿Qué disposición normativa garantiza la autonomía de los municipios?
+
+Una Ley Orgánica
+La Constitución
+Una Ley Ordinaria
+Un Decreto-Ley
+
+13. Si una Comunidad Autónoma no cumpliese las obligaciones que la Constitución le imponga, el 
+Gobierno, previo
+requerimiento al Presidente de ésta CC.AA., podrá adoptar las medidas necesarias para obligarla, 
+previa aprobación:
+
+Por mayoría absoluta del Congreso
+Por mayoría absoluta del Senado
+Por mayoría simple del Congreso
+Por mayoría simple del Senado
+
+
+14. Los estatutos de autonomía deberán contener:
+
+La delimitación de su territorio
+
+La sede de las instituciones autónomas propias
+Las competencias asumidas
+
+Todas las anteriores son correctas
+
+15. Una vez sancionados y promulgados los respectivos estatutos, solamente podrán ser modificados 
+mediante los
+procedimientos en ellos establecidos y:
+
+Con disposiciones legislativas de la asamblea
+Con disposiciones legislativas del consejo
+
+Con referéndum entre los electores inscritos en sus censos electorales
+
+Con referéndum entre los electores inscritos en todo el territorio nacional
+
+16. ¿Cuál de las siguientes afirmaciones no es correcta?:
+
+Todos los españoles tienen los mismos derechos en la península e islas
+Todos los españoles tienen las mismas obligaciones
+
+Todos los españoles tienen el derecho y el deber de defender España.
+
+Todas las anteriores son incorrectas
+
+17. El Título Octavo de la Constitución cuenta con:
+
+Tres Capítulos.
+Ningún Capítulo.
+Dos Capítulos
+Un Capítulo.
+
+18. El control de la actividad de los órganos de las Comunidades autónomas, en lo relativo a la 
+administración autónoma y sus
+normas reglamentarias:
+
+Al Tribunal de Cuentas.
+
+Al Gobierno, previo dictamen del Consejo de Estado.
+Al Tribunal Constitucional.
+
+A la jurisdicción contencioso administrativa.
+
+19. Se reconoce autonomía en la Constitución española a:
+
+A las nacionalidades y comunidades autónomas
+A las regiones y a las nacionalidades
+
+A las regiones
+
+A las nacionalidades y regiones
+
+20. Las Comunidades Autónomas podrán adoptar medidas tributarias que supongan obstáculos para la 
+libre circulación de
+mercancías o servicios:
+
+Sí
+
+No
+
+Sólo, en el caso de declaración del Estado de Sitio
+
+Sólo, en el caso de que su asamblea legislativa así lo determine por Ley Orgánica
+
+21. En qué caso excepcional estipula la constitución, la existencia de privilegios económicos de 
+una comunidad Autónoma
+
+
+sobre otra:
+
+Cuando así sea aprobado por sus respectivos estatutos
+Cuando así sea aprobado por las Cortes Generales.
+
+Cuando así sea aprobado por el Gobierno
+
+En ningún caso
+
+22. Las Comunidades Autónomas gozarán de autonomía financiera para el desarrollo y ejecución de sus 
+competencias con
+arreglo a los principios de:
+
+Coordinación con las Haciendas Locales.
+
+Coordinación con la Hacienda estatal y solidaridad entre todos los españoles.
+
+Solidaridad entre todas las Comunidades Autónomas.
+Progresividad, reparto equitativo de la riqueza y justicia distributiva.
+
+23. ¿Cree usted, que mediante la agrupación de municipios limítrofes, los estatutos podrán 
+establecer circunscripciones
+territoriales propias, con personalidad jurídica plena?:
+
+Sí
+
+No
+
+Sólo, si así lo decide su órgano legislativo
+Sólo, si así lo decide su presidente
+
+24. Los Estatutos de Autonomía fueron aprobados por:
+
+Una Ley orgánica
+Una ley ordinaria
+Un Real Decreto
+Un Decreto ley
+
+25. El control de la actividad de los órganos de las Comunidades Autónomas se ejercen:
+
+Por el Gobierno
+
+Por el Tribunal Constitucional
+Por el Tribunal de Cuentas
+
+Todas las anteriores son correctas
+
+26. Según el art. 143.2, la iniciativa del proceso autonómico corresponde:
+
+A las Diputaciones interesadas
+
+Al órgano interinsular correspondiente
+
+A las dos terceras partes de la población que represente
+
+Todas las anteriores son correctas
+
+27. Dentro del municipio los Concejales:
+
+Serán elegidos por los alcaldes.
+
+Serán elegidos por los ciudadanos o por el Alcalde
+
+Serán elegidos por los ciudadanos
+
+Serán elegidos por la Diputación Provincial.
+
+28. ¿Cuál de las siguientes competencias puede asumir según el artículo 148 de la Constitución las 
+CC.AAS?:
+
+
+Inmigración y derecho de asilo.
+Administración de justicia.
+
+Régimen aduanero.
+
+La gestión en materia de protección del medio ambiente.
+
+29. ¿Qué órgano constitucional, podrá autorizar la constitución de una comunidad autónoma, cuando 
+su ámbito territorial no
+supere el de una provincia?:
+
+El Rey
+
+El Gobierno
+
+Las Cortes Generales
+
+El Congreso en sesión plenaria
+
+30. La Administración Local se recoge en la Constitución en el:
+
+El Título VI
+El Título VIII
+El Título VII
+El Título IX
+
+31. El gobierno y la administración autónoma de las provincias está encomendada:
+
+A las Diputaciones.
+
+A los Cabildos o Consejos.
+
+A las Subdelegaciones de Gobierno.
+
+Las respuestas A) y B) son correctas.
+
+32. Las de colaboración financiera entre las Comunidades Autónomas y el Estado:
+
+Será regulada mediante Ley Orgánica.
+
+Será regulada en los Estatutos de Autonomía.
+
+No es susceptible de regulación, en tanto en cuanto tal colaboración no es posible.
+Está regulada en la Constitución.
+
+33. Respecto de una de las siguientes materias, por ser exclusiva del Estado, no podrán ser 
+asumidas competencias, en
+principio, por las Comunidades Autónomas:
+
+Bases del régimen minero y energético.
+
+Vigilancia y protección de sus edificios e instalaciones.
+Promoción de la adecuada utilización del ocio.
+
+Promoción del deporte.
+
+34. La organización judicial en el ámbito de la Comunidad Autónoma, estará culminada:
+
+Por un Tribunal Superior de Justicia, sin perjuicio de la jurisdicción que corresponde al Tribunal 
+Supremo.
+
+Por un Tribunal Superior de Justicia, que asumirá en el ámbito territorial de la Comunidad Autónoma 
+la jurisdicción que
+sobre el mismo ostentaba el Tribunal Supremo
+
+Por una Audiencia Territorial, sin perjuicio de la jurisdicción que corresponde al Tribunal 
+Supremo.
+
+Por las respectivas Audiencias Provinciales, sin perjuicio de la jurisdicción que corresponde al 
+Tribunal Supremo.
+
+35. Dentro del título de la Constitución que regula la organización territorial del Estado, ¿Qué 
+capítulo habla de la
+administración local?:
+
+
+El capítulo I
+El capítulo II
+El capítulo III
+El capítulo IV
+
+36. De dónde se nutrirán económicamente las haciendas locales:
+
+De tributos propios.
+
+De tributos de participación del Estado.
+
+De tributos de participación de las Comunidades Autónomas.
+
+Todas las anteriores son correctas.
+
+37. Respecto de una de las siguientes materias, por ser exclusiva del Estado, no podrán ser 
+asumidas competencias, en
+principio, por las Comunidades Autónomas:
+
+Regulación de las condiciones de obtención, expedición y homologación de títulos académicos.
+
+Patrimonio monumental de interés de la Comunidad Autónoma.
+Ferias interiores.
+
+Aguas minerales y termales.
+
+38. ¿Cuál de las siguientes competencias no son propias del Estado?:
+
+Legislación laboral
+Derecho de asilo
+
+Los puertos de refugio
+
+Administración de justicia
+
+39. Según el artículo 148 de la Constitución, transcurridos                       , y mediante la 
+reforma de sus estatutos, las
+Comunidades Autónomas podrán ampliar sucesivamente sus competencias dentro del marco establecido en 
+el artículo 149:
+
+Dos años.
+Tres años.
+Cuatro años.
+Cinco años.
+
+40. Los acuerdos entre las Comunidades Autónomas:
+
+Podrán celebrarse entre sí para la gestión y prestación de servicios propios de dichas Comunidades.
+
+No será preciso que se prevean en los respectivos Estatutos los supuestos en que procedan, así como 
+sus requisitos y
+términos.
+
+Dichos acuerdos no necesitarán la autorización de las Cortes Generales, ni ser comunicados a la 
+misma.
+Todas las otras respuestas son falsas.
+
+41. ¿Cuál de las siguientes competencias no son de la Comunidades Autónomas?:
+
+El fomento de la cultura, de la investigación
+
+Sanidad exterior
+
+La pesca en aguas interiores
+
+Los montes y aprovechamientos forestales
+
+42. Con el fin de corregir desequilibrios económicos interterritoriales y hacer efectivo el 
+principio de solidaridad, se constituirá:
+
+Un fondo de ayuda a las Comunidades Autónomas
+Un fondo reservado, con el fin de solucionar los desequilibrios entre Comunidades Autónomas
+Un fondo de compensaciones autónomas
+Un fondo de compensación interterritorial
+
+43. El control de la actividad de los órganos de las Comunidades Autónomas, en lo relativo al 
+ejercicio de las funciones
+delegadas respecto de las materias de competencia exclusiva del Estado, corresponderá:
+
+A la jurisdicción contencioso administrativa.
+Al Tribunal Constitucional.
+Al Gobierno, previo dictamen del Consejo de Estado.
+Al Tribunal de Cuentas.
+
+44. Según el art. 141.4 de la Constitución, en los archipiélagos, las islas tendrán además su 
+administración propia en forma de:
+
+Diputaciones
+Subdelegación de Gobierno
+Consejos
+
+Las respuestas A) y C) son correctas
+
+45. No podrán dictar, por sí mismas, normativa alguna. ¿Cuál de los siguientes extremos no debe 
+aparecer obligatoriamente en
+un Estatuto de Autonomía?
+
+La sede de las Instituciones.
+Las competencias asumidas.
+Las competencias por asumir.
+La delimitación del territorio.
+
+46. Los recursos de las Comunidades Autónomas estarán constituidos por (conteste la incorrecta):
+
+Impuestos cedidos total o parcialmente por el Estado
+Sus propias tasas y contribuciones especiales
+El producto de las operaciones de crédito
+Tributos por el paso de servicios por su territorio
+
+47. Con el fin de corregir desequilibrios económicos interterritoriales y hacer el principio de 
+solidaridad, se constituye:
+
+Una ayuda per-cápita por habitante.
+Un fondo asignado por la Comunidad Autónoma.
+Un fondo de compensación.
+Todas las anteriores son correctas.
+
+48. ¿Cuál de las siguientes competencias son del Estado?:
+
+Deuda pública
+Sanidad exterior
+Legislación sobre propiedad intelectual e industrial
+Todas son correctas
+
+49. ¿Qué competencias del artículo 151 asumen las Comunidades Autónomas históricas?
+
+Las negociadas con el gobierno central tras el proceso autonómico
+Las negociadas con el gobierno central en el proceso autonómico
+Todas
+Ningunas
+
+50. ¿Cuál de las siguientes afirmaciones son correctas?:
+
+Una Ley Orgánica garantizará la autonomía de los municipios
+La provincia es una entidad local sin personalidad jurídica propia
+No todos los españoles tienen los mismos derechos y obligaciones
+Se podrán crear agrupaciones de municipios diferentes de la provincia
+
+
