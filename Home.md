@@ -41,7 +41,7 @@ y a la libre circulación de estos datos. Principios y derechos. Obligaciones. [
 La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos.Esquema Nacional de Seguridad y de Interoperabilidad. Normas técnicas de Interoperabilidad. [PDF Tema10](https://drive.google.com/file/d/1I63354BFeZ3F9CJUVhvsZutx7syYtE0p/view?usp=sharing) | [PDF Acceso electronico ciudadanos](https://drive.google.com/file/d/1AMqBbmvTXGf34K_p5jSVjsexBNb-g7mK/view?usp=sharing) | [Test](https://drive.google.com/file/d/1aZ2r-iZq_OY1UsPoOPn0MYakdL-BUgwx/view?usp=sharing)
 
 11. Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas,canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica. [PDF Tema11](https://drive.google.com/file/d/1PnXP6RRWQJIxycNEgvwCXbKr7i4N__95/view?usp=sharing) | [RD 1671/2009](https://drive.google.com/file/d/1FHPNRJyabO6lcKr0dzWYHC5qqm-I0SD6/view?usp=sharing)| [HAP 1949/2014](https://drive.google.com/file/d/1xHUD1orA3_oVQCkknjhkN3ovTbSezbvS/view?usp=sharing) | [PDF Guía Sedes Electronicas v1](https://drive.google.com/file/d/1lrDMxvqGDvrvLX6GAPP0BHTie6E5nfKI/view?usp=sharing) | [Catálogo Servicios Administración v2018](https://drive.google.com/file/d/1Tie8EtQnrbpWWUAGFqp_nX77igTNzqpC/view?usp=sharing)
- \</details>
+</details>
 
 # Temas Bloque 2
 <details>
