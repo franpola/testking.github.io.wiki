@@ -30,18 +30,18 @@
 violencia  de  género.  Discapacidad  y dependencia. [PDF Ley igualdad](https://drive.google.com/file/d/10YdYGWo6cVwxbT1FCGMP3FWrJkNTc2eb/view?usp=sharing) | [PDF Ley Violencia de Género](https://drive.google.com/file/d/10YdYGWo6cVwxbT1FCGMP3FWrJkNTc2eb/view?usp=sharing) | [PDF Ley Discapacidad e inclusion social](https://drive.google.com/file/d/1tbAbOYGTaWqvnAdCvbT1Dhxg0o8XoHKl/view?usp=sharing) | [Test](https://drive.google.com/file/d/1-SLUa0sUPm7kUZuySG7C5RiwJGjyxoo2/view?usp=sharing)
 
 8. La sociedad de la información. Identidad y firma electrónica: régimen jurídico.
- El DNI electrónico. La Agenda Digital para España.
+ El DNI electrónico. La Agenda Digital para España. [PDF Tema8](https://drive.google.com/file/d/1WZN4XmLiZzKBzIGEWNTJCNRK4QKu78ty/view?usp=sharing) | [Reglamento UE 910/2014](https://drive.google.com/file/d/1yvmjhF4gwvO2RFU7YNhdufCTMEfydau0/view?usp=sharing) | [PDF Ley PACAP 39/2015](https://drive.google.com/file/d/1Vn8dwlGK7BqfB_uOFH_mEKjFNAj8aClI/view?usp=sharing) | [PDF Servicios información y comercio electronico](https://drive.google.com/file/d/15eyRq1UZCz831W0kzpjH7R_NtwZn_mmH/view?usp=sharing) | [PDF Servicios electronicos de confianza](https://drive.google.com/file/d/1cBZU1ZaP4ZPAvv_OY_GPCE-rKB6A78l7/view?usp=sharing) | [Test](https://drive.google.com/file/d/14sgjuRtIdnYn-MAjUbMZ-XJf-2sqCQ18/view?usp=sharing)
 
 9. La protección de datos personales. Régimen jurídico. 
 El Reglamento (UE) 2016/679, de 27 de abril, relativo a la protección de
 las personas físicas en lo que respecta al tratamiento de datos personales 
-y a la libre circulación de estos datos. Principios y derechos. Obligaciones. 
+y a la libre circulación de estos datos. Principios y derechos. Obligaciones. [PDF Tema9](https://drive.google.com/file/d/1ErQPt3DEcxz5znffSnCvt3ixFQKN97KG/view?usp=sharing) | [Reglamento UE 2016/679 Desde pag. 32](https://drive.google.com/file/d/1DBp1L_iGNQE0eTkMC2YK5Rtdhg5Ap_ME/view?usp=sharing) | [L.O. 3/2018 - Protecció datos personales](https://drive.google.com/file/d/1kj4A4jXewz5jd63gg1TA3XCee0ipKdxO/view?usp=sharing) | [Test](https://drive.google.com/file/d/1Yl3GAHaM4JfizK-8hH1-G9M5mAusi-jv/view?usp=sharing)
 
 10. Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. 
-La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos.Esquema Nacional de Seguridad y de Interoperabilidad. Normas técnicas de Interoperabilidad.
+La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos.Esquema Nacional de Seguridad y de Interoperabilidad. Normas técnicas de Interoperabilidad. [PDF Tema10](https://drive.google.com/file/d/1I63354BFeZ3F9CJUVhvsZutx7syYtE0p/view?usp=sharing) | [PDF Acceso electronico ciudadanos](https://drive.google.com/file/d/1AMqBbmvTXGf34K_p5jSVjsexBNb-g7mK/view?usp=sharing) | [Test](https://drive.google.com/file/d/1aZ2r-iZq_OY1UsPoOPn0MYakdL-BUgwx/view?usp=sharing)
 
-11. Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas,canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica.
-</details>
+11. Instrumentos para el acceso electrónico a las Administraciones públicas: sedes electrónicas,canales y puntos de acceso, identificación y autenticación. Infraestructuras y servicios comunes en materia de administración electrónica. [PDF Tema11](https://drive.google.com/file/d/1PnXP6RRWQJIxycNEgvwCXbKr7i4N__95/view?usp=sharing) | [RD 1671/2009](https://drive.google.com/file/d/1FHPNRJyabO6lcKr0dzWYHC5qqm-I0SD6/view?usp=sharing)| [HAP 1949/2014](https://drive.google.com/file/d/1xHUD1orA3_oVQCkknjhkN3ovTbSezbvS/view?usp=sharing) | [PDF Guía Sedes Electronicas v1](https://drive.google.com/file/d/1lrDMxvqGDvrvLX6GAPP0BHTie6E5nfKI/view?usp=sharing) | [Catálogo Servicios Administración v2018](https://drive.google.com/file/d/1Tie8EtQnrbpWWUAGFqp_nX77igTNzqpC/view?usp=sharing)
+ \</details>
 
 # Temas Bloque 2
 <details>
