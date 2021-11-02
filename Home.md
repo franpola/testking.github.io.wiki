@@ -5,7 +5,7 @@
  <summary>Organización  del Estado  y  Administración electrónica </summary>
 
 1. La  Constitución  Española  de  1978. 
- Derechos  y  deberes  fund amentales.
+ Derechos  y  deberes  fundamentales.
  Su  garantía  y  suspensión.  La  Jefatura  del  Estado. 
  La  Corona.  Funciones constitucionales  del Rey.
 
