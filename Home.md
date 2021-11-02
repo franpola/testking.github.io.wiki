@@ -87,25 +87,25 @@ La gestión electrónica de los procedimientos administrativos: registros, notif
 <details>
  <summary>Sistemas y comunicaciones</summary> 
 
-1. Administración del Sistema operativo y software de base.Actualización, mantenimiento y reparación del sistema operativo. 
+1. Administración del Sistema operativo y software de base.Actualización, mantenimiento y reparación del sistema operativo. [PDF Tema1](https://drive.google.com/file/d/1h2yU0qn1Sw82uTwQ7Hq1spMrG0WGEZRW/view?usp=sharing)
 
-2. Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario.  
+2. Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario. [PDF Tema 2](https://drive.google.com/file/d/1rPGJfRB-EY357FXGann0jSO5D3jBltT8/view?usp=sharing) | [Test](https://drive.google.com/file/d/1utbTalekBC-PhOiOSk2qJP-bRcdb0Znf/view?usp=sharing)
 
-3. Administración de servidores de correo electrónico sus protocolos.Administración de contenedores y microservicios.
+3. Administración de servidores de correo electrónico sus protocolos.Administración de contenedores y microservicios. [PDF Tema3](https://drive.google.com/file/d/1Gk6k0-kxF2uZYKhk-2sgKkOodCw8rrkJ/view?usp=sharing) | [Test](https://drive.google.com/file/d/1s2Z2PKOqp1-8dHeauAnNvriWxC5KM_I1/view?usp=sharing)
 
-4. Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico.
+4. Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico. [PDF Tema4](https://drive.google.com/file/d/1xwWIiuULwd0NauGJVS5-2OjNnZIfgO7D/view?usp=sharing)
 
 5. Conceptos de seguridad de los sistemas de información. 
 Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. 
-Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario.
+Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario. [PDF Tema5](https://drive.google.com/file/d/1R4Cp83GOnY-D2gGIlibx9A_N8kZo_qsi/view?usp=sharing)
 
- 6. Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas. 
+ 6. Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas. [PDF Tema6](https://drive.google.com/file/d/1GbiP0lC0Knw1Ml_0ODsm02ayOSXV6t-w/view?usp=sharing)
 
- 7. El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP. 
+ 7. El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP. [PDF Tema7](https://drive.google.com/file/d/1mPwEqTSj9KY_6BcZu1QrXbKv8wB8R-1N/view?usp=sharing)
 
- 8. Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS. 
+ 8. Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS. [PDF Tema8](https://drive.google.com/file/d/1sDqwPEzo0A6lm2qVtra0mdxHvwnh2vY-/view?usp=sharing)
 
- 9. Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario. 
+ 9. Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario. [PDF Tema9](https://drive.google.com/file/d/15U2bHDbZcQ6nN7d3Tdoy9gEq-_YoDsc-/view?usp=sharing)
 
-10. Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. 
+10. Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. [PDF Tema10](https://drive.google.com/file/d/1v0SnnPkaMzG8YjHWygMvMl4aKWPWw-hA/view?usp=sharing)
 </details>
