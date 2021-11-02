@@ -97,7 +97,7 @@ La gestión electrónica de los procedimientos administrativos: registros, notif
 
 5. Conceptos de seguridad de los sistemas de información. 
 Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. 
-Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario. [PDF Tema5](https://drive.google.com/file/d/1R4Cp83GOnY-D2gGIlibx9A_N8kZo_qsi/view?usp=sharing)
+Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario. [PDF Tema5](https://drive.google.com/file/d/1R4Cp83GOnY-D2gGIlibx9A_N8kZo_qsi/view?usp=sharing) | [Soluciones de Ciberseguridad CCN-CERT](https://www.ccn-cert.cni.es/soluciones-seguridad.html)
 
  6. Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas. [PDF Tema6](https://drive.google.com/file/d/1GbiP0lC0Knw1Ml_0ODsm02ayOSXV6t-w/view?usp=sharing)
 
