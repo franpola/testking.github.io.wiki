@@ -8,7 +8,7 @@
  Derechos  y  deberes  fundamentales.
  Su  garantía  y  suspensión.  La  Jefatura  del  Estado. 
  La  Corona.  Funciones constitucionales  del Rey.
-
+[PDF Tema1](https://drive.google.com/file/d/1YCtpTJODoKxTE_K_VASxwSJcSxVupJT7/view?usp=sharing "Temario de E.Rodriguez")
  2. Las  Cortes  Generales.  Atribuciones  del  Congreso  de 
  los  Diputados  y  del Senado.  El  Tribunal  Constitucional. 
  Composición  y  atribuciones.  El  Defensor del Pueblo.
