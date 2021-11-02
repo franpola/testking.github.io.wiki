@@ -62,25 +62,25 @@ La gestión electrónica de los procedimientos administrativos: registros, notif
 <details>
 <summary>Desarrollo de sistemas</summary>
 
-1. Modelo conceptual de datos. Entidades, atributos y relaciones.Reglas de modelización. Diagramas de flujo de datos. Reglas de construcción.Descomposición en niveles. Flujogramas. 
+1. Modelo conceptual de datos. Entidades, atributos y relaciones.Reglas de modelización. Diagramas de flujo de datos. Reglas de construcción.Descomposición en niveles. Flujogramas. [PDF Tema1](https://drive.google.com/file/d/1oJZUihPFrkFpnGFNYyrAqXIvH7EKxSil/view?usp=sharing) | [Test](https://drive.google.com/file/d/1oh0aU8jA_wykf7SRJ69vd_vV0ia8CPBB/view?usp=sharing) |  [Ejercicios modelamiento E-R](https://drive.google.com/file/d/1BinqJyCoY4kncgtsyl_xw7JPlXkTmGz6/view?usp=sharing)
 
-2. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización. 
+2. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización. [PDF Tema2](https://drive.google.com/file/d/1DRB6owFhGIpHYXkRazEO7VL2tszqhVUE/view?usp=sharing) | [Test](https://drive.google.com/file/d/1cx7vpeCaDcfYnBpnJda-WI2TuLUXgknJ/view?usp=sharing)
 
-3. Lenguajes de programación.Representación de tipos de datos.Operadores. Instrucciones condicionales. Bucles y recursividad.Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.  
+3. Lenguajes de programación.Representación de tipos de datos.Operadores. Instrucciones condicionales. Bucles y recursividad.Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa. [PDF Tema3](https://drive.google.com/file/d/1hpYHPGAy58sq6o6kU2-UBl0KDe1NOsD5/view?usp=sharing) | [Test](https://drive.google.com/file/d/17bvSP9bvD2zE-zncpQaAjvOCESyN-zD8/view?usp=sharing)
 
-4. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.
+4. Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores. [PDF Tema4](https://drive.google.com/file/d/1sbOQur2VA-k_M1Ilk2kktaRul3Xgepjx/view?usp=sharing) | [Resumen SQL](https://drive.google.com/file/d/1v-XWUrEHwXzA6Wo7xo5mPj0YqSNQmeG5/view?usp=sharing) | [PDF Fundamentos SQL](https://drive.google.com/file/d/1Yj3S6lpmnZlZg48vDSZrMSAvX4RWILBT/view?usp=sharing) | [Ejercicios SQL](https://drive.google.com/file/d/19yyu9xdbzNmYqb-1JKSIVUQELlX2ZNYK/view?usp=sharing) | [Test](https://drive.google.com/file/d/1r_u_okmnaJPKNRcm4eM1JFyrBDkvpMWM/view?usp=sharing)
 
-5. Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML). 
+5. Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML). [PDF Tema5](https://drive.google.com/file/d/1oYsm15sqJt7XQt4-cVCuAFLnDICUsomV/view?usp=sharing) | [PDF Resumen Patrones Diseño](https://drive.google.com/file/d/1m9GGRaNNzvslFdc7MPZR8DTywrN-_HRZ/view?usp=sharing) | [Test](https://drive.google.com/file/d/1_bOCSUxVIQwLi4Ge03p9Y33aqN1bXLk9/view?usp=sharing)
 
-6. Arquitectura Java EE/Jakarta EE y plataforma .NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos.
+6. Arquitectura Java EE/Jakarta EE y plataforma .NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. [PDF Tema6](https://drive.google.com/file/d/15ZPdrGAOhFfrkb3g5f7fipR55uZ9BNE_/view?usp=sharing)
 
-7. Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados. 
+7. Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados. [PDF Tema7](https://drive.google.com/file/d/1JUElCpblE7BCbqq96t9hbxtnvDFkBCYV/view?usp=sharing)
 
-8. Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores ylenguajes de programación web. Lenguajes de script. 
+8. Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores ylenguajes de programación web. Lenguajes de script. [PDF Tema8](https://drive.google.com/file/d/1D93fLAP7qFDbtun3hxQXgdZ439nQ6DaH/view?usp=sharing)
 
-9. Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información.Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas. 
+9. Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información.Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas. [PDF Tema9](https://drive.google.com/file/d/1wgQpwFEI3R-NN2Ad3RXFlawWJY4MqDsB/view?usp=sharing) | [Test](https://drive.google.com/file/d/15IT2qoT7Cs6I1vfpcdx_hL0CVBCFbAfo/view?usp=sharing)
 
-10. Herramientas CASE: características. Repositorios: estructura y actualización.Generación de código y documentación. Metodologías de desarrollo. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software.
+10. Herramientas CASE: características. Repositorios: estructura y actualización.Generación de código y documentación. Metodologías de desarrollo. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software. [PDF Tema10](https://drive.google.com/file/d/1BTKskBdgbeKmIVak7SJAUpzzxjy2DnHg/view?usp=sharing) | [Git Fundamentos](https://drive.google.com/file/d/1Jd5VCX_fa0_s47AqzDFjqMHJE_DEmkdt/view?usp=sharing) | [Test](https://drive.google.com/file/d/1_IWt9NY8_Z5Ilerr8TFBKZdWPODlV71c/view?usp=sharing)
 </details>
 
 # Temas Bloque 4
