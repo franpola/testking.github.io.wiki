@@ -15,7 +15,7 @@
 [PDF Tema2](https://drive.google.com/file/d/18iORV7JdGnTiD29TOwWsrkgVxq60slAM/view?usp=sharing "Temario de E.Rodriguez") | [Test](https://drive.google.com/file/d/1fdXyyua3jLmvpBCH2O-xIDpdVe5VW3bR/view?usp=sharing)
  3. El  Gobierno.  Su  composición.  Nombramiento  y  cese. 
  Las  funciones  del Gobierno.  Relaciones  entre  el Gobierno
- y  las  Cortes Generales. [PDF Tema3](https://drive.google.com/file/d/18XL1AgknWJQj7aI3ZvNVmzJTW-kM8nvW/view?usp=sharing "Temario de E.Rodriguez") | [Test 1/3](https://drive.google.com/file/d/100MgJeg74qBeHCnXRE7MYTvtpW_h1l5u/view?usp=sharing) | [Test 2/3](https://drive.google.com/file/d/1fAHiA981y3bFHBpblj1ZZ9C29UJO1ZB2/view?usp=sharing) | [Test 3/3](https://drive.google.com/file/d/1auUQvj0TA-feOnWH_ZzEajPCUf4-zrMg/view?usp=sharing)
+ y  las  Cortes Generales. [PDF Tema3](https://drive.google.com/file/d/18XL1AgknWJQj7aI3ZvNVmzJTW-kM8nvW/view?usp=sharing "Temario de E.Rodriguez") | [Test 1/3](https://drive.google.com/file/d/100MgJeg74qBeHCnXRE7MYTvtpW_h1l5u/view?usp=sharing) | [Test 2/3](https://drive.google.com/file/d/1fAHiA981y3bFHBpblj1ZZ9C29UJO1ZB2/view?usp=sharing) | [Test 3/3](https://drive.google.com/file/d/1auUQvj0TA-feOnWH_ZzEajPCUf4-zrMg/view?usp=sharing) | [Ley Gobierno 50/1997](https://drive.google.com/file/d/1XYuydhg9sHbBvK8X2T52P36G3q1EibHY/view?usp=sharing) | [Test Ley Gobierno](https://drive.google.com/file/d/1XYuydhg9sHbBvK8X2T52P36G3q1EibHY/view?usp=sharing)
 
  4. El  Gobierno  Abierto.  Concepto  y  principios  informadores.  La  Ley 19/2013,  de  9  de  diciembre,  de  transparencia,  a cceso  a  la  información  pública  y buen gobierno.  El  Consejo  de  Transparencia  y  Buen  Gobierno: funciones.  La Agenda  2030  y  los Objetivos de  Desarrollo  Sostenible. 
 
