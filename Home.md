@@ -47,15 +47,15 @@ La gestión electrónica de los procedimientos administrativos: registros, notif
 <details>
 <summary>Tecnología básica</summary>
 
-1. Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.
+1. Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos. [PDF Tema1](https://drive.google.com/file/d/1sLCaU6GuQUH2s_PimjbxTuot5Lsvvgjy/view?usp=sharing) | [Test](https://drive.google.com/file/d/1vtMTidYU5IOLnuLT0ZjyFVDV5ge15H2k/view?usp=sharing)
 
-2. Periféricos: conectividad y administración. Elementos de impresión.Elementos de almacenamiento. Elementos de visualización y digitalización.
+2. Periféricos: conectividad y administración. Elementos de impresión.Elementos de almacenamiento. Elementos de visualización y digitalización. [PDF Tema2](https://drive.google.com/file/d/1pbh3xSXLN__uinVdm34sc2FnjTjcXo87/view?usp=sharing) | [Test](https://drive.google.com/file/d/11R37picsblyti-goSKvXdpE_5x56qNHU/view?usp=sharing)
 
-3. Tipos abstractos y Estructuras de datos. Organizaciones de ficheros.Algoritmos. Formatos de información y ficheros.
+3. Tipos abstractos y Estructuras de datos. Organizaciones de ficheros.Algoritmos. Formatos de información y ficheros. [PDF Tema3](https://drive.google.com/file/d/1Qt3Xgyv_6Snc7pvMqWjFt0HNPm4da6TN/view?usp=sharing) | [Test](https://drive.google.com/file/d/1v_oib7hvi9DlN1t2i2BDDjqfgMR9sL-N/view?usp=sharing)
 
 4. Sistemas operativos. Características y elementos constitutivos.Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles.
-
- 5. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.  
+[PDF Tema4](https://drive.google.com/file/d/1jZyAiPxf6IgBCY5__JDCqTbH6FepiAqz/view?usp=sharing) | [Test](https://drive.google.com/file/d/1jZyAiPxf6IgBCY5__JDCqTbH6FepiAqz/view?usp=sharing)
+ 5. Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes. [PDF Tema5](https://drive.google.com/file/d/1hLfaSuPYU51b0EpkOu-PzFDmWw1XVa2R/view?usp=sharing) | [Test](https://drive.google.com/file/d/1Ute1CVrVKD8-gx8a3T2nTRap2z5Jo-Wb/view?usp=sharing) 
 </details>
 
 # Temas Bloque 3
