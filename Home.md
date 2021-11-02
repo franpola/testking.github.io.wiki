@@ -19,15 +19,15 @@
 
  4. El  Gobierno  Abierto.  Concepto  y  principios  informadores.  La  Ley 19/2013,  de  9  de  diciembre,  de  transparencia,  a cceso  a  la  información  pública  y buen gobierno.  El  Consejo  de  Transparencia  y  Buen  Gobierno: funciones.  La Agenda  2030  y  los Objetivos de  Desarrollo  Sostenible. [PDF Tema4](https://drive.google.com/file/d/1jeryOqIK0b7uIf_OfCtf6G7KuonQqGUx/view?usp=sharing) | [Test](https://drive.google.com/file/d/1LGimsWf0B7UUcnQDK0LrrdNa6NhSIA_W/view?usp=sharing) | [Ley Transparencia 19/2013](https://drive.google.com/file/d/1d5pDhmr-2ksyhS4qnCtstexVstGNHWF8/view?usp=sharing) | [Esquema Ley Transparencia](https://drive.google.com/file/d/1Y6kOcQfwYcixhqGzufg4pJJKJzMhzwr1/view?usp=sharing) | [Portal de Transparencia.Planes de Acción](https://transparencia.gob.es/transparencia/transparencia_Home/index/Gobierno-abierto/planes-accion.html)
 
-5. La  Administración  Pública:  principios  constitucionales  informadores.La Administración  General del  Estado:  organización  y  personal  a  su servicio.  El texto  refundido  del  Estatuto  Básico  del  Empleo  Público  y  demás  normativa  de aplicación.  Las  Comunidades  Autónomas  y  la Administración  local:  regulación constitucional. 
+5. La  Administración  Pública:  principios  constitucionales  informadores.La Administración  General del  Estado:  organización  y  personal  a  su servicio.  El texto  refundido  del  Estatuto  Básico  del  Empleo  Público  y  demás  normativa  de aplicación.  Las  Comunidades  Autónomas  y  la Administración  local:  regulación constitucional. [PDF Tema 5](https://drive.google.com/file/d/1BgouvsvB3daxd1AQdvhdd6_U19j9gdLA/view?usp=sharing) | [Test](https://drive.google.com/file/d/1nXd2El3NO_sqZIb0RRcxuvKYyyHyTTV3/view?usp=sharing)
 
-6. Las  fuentes  del  derecho  administr ativo.  La  jerarquía  de  las  fuentes. La ley. Las  disposiciones  del  Ejecutivo  con  fuerza  de  ley: decretoley  y decreto legislativo.  El  reglamento:  concepto,  clases  y  límites.  Otras fuentes  del  derecho administrativo.
+6. Las  fuentes  del  derecho  administr ativo.  La  jerarquía  de  las  fuentes. La ley. Las  disposiciones  del  Ejecutivo  con  fuerza  de  ley: decretoley  y decreto legislativo.  El  reglamento:  concepto,  clases  y  límites.  Otras fuentes  del  derecho administrativo. [PDF Tema6](https://drive.google.com/file/d/1KpywZaalvNsahMc2HjuR6a9L3_Nnc7Pa/view?usp=sharing) | [Test](https://drive.google.com/file/d/1r8g23UiqE6rctBp1VSuFlZOaB0R_eQiS/view?usp=sharing)
 
  7. Políticas  de  igualdad  de  género.  La  Ley Orgánica  3/2007,  de  22 
  de marzo,  para  la  igualdad  efectiva  de  mujeres  y  hombres. 
  Políticas  contra  la violencia  de  género.  La  Ley  Orgánica  1/2004, 
  de  28  de  diciembre,  de  medidas de  protección  integral  contra  la  
-violencia  de  género.  Discapacidad  y dependencia
+violencia  de  género.  Discapacidad  y dependencia. [PDF Ley igualdad](https://drive.google.com/file/d/10YdYGWo6cVwxbT1FCGMP3FWrJkNTc2eb/view?usp=sharing) | [PDF Ley Violencia de Género](https://drive.google.com/file/d/10YdYGWo6cVwxbT1FCGMP3FWrJkNTc2eb/view?usp=sharing) | [PDF Ley Discapacidad e inclusion social](https://drive.google.com/file/d/1tbAbOYGTaWqvnAdCvbT1Dhxg0o8XoHKl/view?usp=sharing) | [Test](https://drive.google.com/file/d/1-SLUa0sUPm7kUZuySG7C5RiwJGjyxoo2/view?usp=sharing)
 
 8. La sociedad de la información. Identidad y firma electrónica: régimen jurídico.
  El DNI electrónico. La Agenda Digital para España.
