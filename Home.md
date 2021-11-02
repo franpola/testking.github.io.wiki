@@ -12,7 +12,7 @@
  2. Las  Cortes  Generales.  Atribuciones  del  Congreso  de 
  los  Diputados  y  del Senado.  El  Tribunal  Constitucional. 
  Composición  y  atribuciones.  El  Defensor del Pueblo.
-
+[PDF Tema2](https://drive.google.com/file/d/18iORV7JdGnTiD29TOwWsrkgVxq60slAM/view?usp=sharing "Temario de E.Rodriguez") | [Test] (https://drive.google.com/file/d/1fdXyyua3jLmvpBCH2O-xIDpdVe5VW3bR/view?usp=sharing)
  3. El  Gobierno.  Su  composición.  Nombramiento  y  cese. 
  Las  funciones  del Gobierno.  Relaciones  entre  el Gobierno
  y  las  Cortes Generales.
