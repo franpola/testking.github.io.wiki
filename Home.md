@@ -110,4 +110,5 @@ Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Inf
 10. Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión. [PDF Tema10](https://drive.google.com/file/d/1v0SnnPkaMzG8YjHWygMvMl4aKWPWw-hA/view?usp=sharing)
 </details>
 
-# Apuntes Telegram Bloque 1-9
+# Chuletas
+[Chuleta](https://drive.google.com/file/d/1CH1VZ1eL2DmuIMM1cF3Dx68tkxmEWrNZ/view?usp=sharing)
