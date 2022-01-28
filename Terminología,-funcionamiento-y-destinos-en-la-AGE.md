@@ -4,7 +4,7 @@
   <summary>Complemento de destino</summary><br />
 
 
-Parte de la retribución de los funcionarios que se corresponde con **_el nivel_** de su puesto de trabajo o con su **_grado personal_**.
+Es una parte de la retribución de los funcionarios que se corresponde con **_el nivel_** de su puesto de trabajo o con su **_grado personal_**.
 
 Más Info sobre niveles y grados personales en [este enlace](https://www.funcionariodelestado.com/2020/06/grupos-de-clasificacion-de-los.html?m=1)
 
