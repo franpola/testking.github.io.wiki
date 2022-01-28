@@ -1,6 +1,6 @@
 # Terminología
-<details>
 
+<details>
 <summary>Complemento de destino</summary>
 Adm. Parte de la retribución de los funcionarios que se corresponde con _el nivel_ de su puesto de trabajo o con su grado personal.
 
