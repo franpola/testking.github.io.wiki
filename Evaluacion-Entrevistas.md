@@ -1,5 +1,4 @@
-# Ministerio de Sanidad								
-Paseo del Prado 18 - 21		
+	
 # Ministerio de Consumo								
 Paseo del Prado 18 - 22		
 # Ministerio de Igualdad								
