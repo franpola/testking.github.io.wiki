@@ -1,13 +1,3 @@
-
-# Ministerio de Derechos Sociales y Agenda 2030							
-<details>
- <summary>Dirección </summary> 
-
-Paseo del Prado 18 - 20		
-</details> 
-
-***
-
 # Ministerio de Sanidad								
 Paseo del Prado 18 - 21		
 # Ministerio de Consumo								
