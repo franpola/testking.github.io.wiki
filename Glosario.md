@@ -1,0 +1,3 @@
+**Pregunta:** una pregunta absurda, que son tardes?
+
+**Respuesta:** Las tardes son la especial dedicación. Son 2,5 horas más a la semana, lo que te supone tener que hacer 40 horas (si no tienes cortesía) cobras unos 200€ más de media y tienes que quedarte por la tarde obligatoriamente 1 o 2 días a la semana hasta una hora determinada, depende del organismo. En los que son 1 suele ser hasta las 18:30 y en los que son dos hasta las 17:30
