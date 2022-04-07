@@ -23,7 +23,8 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 # Ministerio de Ciencia e Innovación								          
 Paseo de la Castellana 162		
 # Ministerio de Asuntos Exteriores, Unión Europea y Cooperación						
-Plaza De la Provincia 1		
+Plaza De la Provincia 1
+[Resúmenes](https://drive.google.com/drive/folders/1cQakx-X6AVEle8C5v0a7qUsY0Lp0tTzx)		
 # Ministerio de Cultura y Deporte								          
 Plaza Del Rey 1		
 # Ministerio de Educación y Formación Profesional							
