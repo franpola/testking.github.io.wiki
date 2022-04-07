@@ -34,7 +34,8 @@ Calle Alcalá 34
 Calle Alcalá 5		
 ## Subsecretaría de Hacienda y Función Pública									
 ### Intervención General de la Administración del Estado						  
-Calle Mateo Inurria 15		04/04/2022
+Calle Mateo Inurria 15
+[Resumen](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
 ### Subdirección General de Tecnologías de la Información y de las Comunicaciones			
 Calle Alcala 9 [Resúmenes](https://drive.google.com/drive/folders/1I_vs5z8gk2tLzGg-53tWtHjF0Gp71MKL)
 # Ministerio de Inclusión, Seguridad Social y Migraciones						
