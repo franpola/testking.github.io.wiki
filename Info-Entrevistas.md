@@ -27,7 +27,7 @@ Plaza De la Provincia 1
 [Resúmenes](https://drive.google.com/drive/folders/1cQakx-X6AVEle8C5v0a7qUsY0Lp0tTzx)		
 ## Ministerio de Cultura y Deporte								          
 Plaza Del Rey 1		
-## Ministerio de Educación y Formación Profesional							
+## Ministerio de Educación y Formación Profesional 🐧 							
 Calle Alcalá 34	
 [Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
 ## Ministerio de Hacienda y Función Pública								  
