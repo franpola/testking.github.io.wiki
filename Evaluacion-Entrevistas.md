@@ -72,7 +72,8 @@ Paseo De la Castellana 3
 # Ministerio de Trabajo y Economía Social								  
 Paseo de la Castellana 63		
 # Ministerio de Transportes, Movilidad y Agenda Urbana							
-Paseo de la Castellana 67		
+Paseo de la Castellana 67
+[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)		
 # Ministerio de Universidades								                  
 Paseo de la Castellana 162		
 # Ministerio del Interior								                  
