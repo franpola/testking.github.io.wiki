@@ -1,4 +1,6 @@
 [Puntuación Entrevistas](https://docs.google.com/spreadsheets/d/1Qhe7sLNmI1olPW2-DRPm1FaI6FmahTT8/edit?usp=sharing&ouid=113522589589695841092&rtpof=true&sd=true)
+# Ministerio de Sanidad
+Paseo del Prado 18 - 20
 # Ministerio de Derechos Sociales y Agenda 2030
 Paseo Del Prado 18 - 20
 # Ministerio de Consumo								
