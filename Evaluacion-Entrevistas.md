@@ -67,10 +67,7 @@ Calle Alcala 9		01/04/2022
 Calle Jose Abascal 39		
 # Ministerio de Justicia								                 
 Calle San Bernardo 45		
-## Subsecretaria de Justicia							                          
-Calle San Bernardo 45		
-### División de Tecnologías y Servicios Públicos Digitales						  
-Calle Bolsa 8		
+[Información](https://drive.google.com/file/d/1OiLBZ2fY3W2BCY_x2MrJe35r0VM94-9r/view?usp=drivesdk)	
 # Ministerio de Política Territorial								          
 Paseo De la Castellana 3		
 # Ministerio de Trabajo y Economía Social								  
