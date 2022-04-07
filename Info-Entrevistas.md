@@ -54,6 +54,6 @@ Paseo de la Castellana 67
 Paseo de la Castellana 162		
 ## Ministerio del Interior								                  
 Calle Amador de los Ríos 7		
-## Ministerio para la Transición Ecológica y el Reto Demográfico 🐧 					
+## Ministerio para la Transición Ecológica y el Reto Demográfico🐧				
 Plaza San Juan de la Cruz 10
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)		
