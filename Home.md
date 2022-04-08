@@ -65,7 +65,8 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 * promoción a niveles superiores (indican como ejemplo la promo anterior)	
 * Productividad de 250€ (no es inmediato, sobre un par de meses)
 * 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
-#### Servicios
+#### Otros
+* Vacaciones: Intentan cumplir la normativa general de función pública, pero son más permisivos siempre que se asegure el servicio. No hay problema en juntar vacaciones y moscosos, pero hay que ponerse de acuerdo con los compañeros para que siempre haya servicio
 * Nivel de ruido bajo.
 * No tienen cafetería/ comedor
 * Ayudas plan de acción social del Ministerio (estudios, temas médicos, etc)
