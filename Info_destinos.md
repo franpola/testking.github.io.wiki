@@ -43,7 +43,8 @@ Calle Jose Abascal 39
 Calle San Bernardo 45		
 [Información](https://drive.google.com/file/d/1OiLBZ2fY3W2BCY_x2MrJe35r0VM94-9r/view?usp=drivesdk)	
 ## Ministerio de Política Territorial								          
-Paseo De la Castellana 3		
+Paseo De la Castellana 3
+[Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)	
 ## Ministerio de Trabajo y Economía Social 🐧 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 Paseo de la Castellana 63		
