@@ -48,6 +48,8 @@ Paseo De la Castellana 3
 Servicios Centrales y delegaciones y subdelegaciones de Gobierno
 
 * Centro de trabajo en SSCC, a los dos años es posible moverse por concurso a subdelegaciones y delegaciones.
+* 37,5 horas sin productividad
+* En la incorporación, rotan a las personas por los distintos grupos para encontrarle el mejor sitio al que se adapte el perfil de cada uno.
 * Mayoritariamente trabajo de gestión, poco trabajo técnico
 * TAI para gestionar/coordinar/planificar 
 * Comunicaciones/sistemas/Cau externalizado
@@ -58,8 +60,19 @@ Servicios Centrales y delegaciones y subdelegaciones de Gobierno
 #### 3. Lugar de Trabajo
 José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)
 #### Tema económico
-* Nivel de entrada 16¿?
+* Nivel de entrada 16
 * promoción a niveles superiores (indican como ejemplo la promo anterior)	
+* Productividad de 250€ (no es inmediato, sobre un par de meses)
+* 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
+#### Servicios
+* Nivel de ruido bajo.
+* No tienen cafetería/ comedor
+* Ayudas plan de acción social del Ministerio (estudios, temas médicos, etc)
+* Parking en Calle Manuel Cortina, 2.
+
+
+
+
 ## Ministerio de Trabajo y Economía Social 🐧 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 Paseo de la Castellana 63		
