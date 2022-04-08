@@ -50,9 +50,9 @@ Servicios Centrales y delegaciones y subdelegaciones de Gobierno
 * Para trabajar en SSCC
 * Nivel de entrada 16¿?
 * Posible promoción a niveles superiores (indican como ejemplo la promo anterior)
-#### Movilidad a provincias
+#### 2. Movilidad a provincias
 Mediante concurso
-#### Ubicación de los Servicios TIC
+#### 3. Ubicación de los Servicios TIC
 José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)	
 ## Ministerio de Trabajo y Economía Social 🐧 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
