@@ -55,6 +55,7 @@ Servicios Centrales y delegaciones y subdelegaciones de Gobierno
 * Comunicaciones/sistemas/Cau externalizado
 * Posibilidad de cambio de departamento/proyecto dentro de SSCC
 * Teletrabajo 20%, hay excepciones en casos especificos donde se concede algún dia mas.
+* 1 día a la semana (siempre el mismo, aunque puede cambiarse, volviendo a realizar la petición) o trabajar las tardes
 * Despachos compartidos
 
 #### 3. Lugar de Trabajo
