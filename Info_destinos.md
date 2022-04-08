@@ -46,13 +46,19 @@ Calle San Bernardo 45
 Paseo De la Castellana 3
 [Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
 Servicios Centrales y delegaciones y subdelegaciones de Gobierno
-#### 1. Sobre los puestos nuevos TAI
+#### 1. Conceptos generales
 * Para trabajar en SSCC
 * Nivel de entrada 16¿?
 * Posible promoción a niveles superiores (indican como ejemplo la promo anterior)
+* Mayoritariamente trabajo de gestión, poco trabajo técnico
+* Existe un CAU pero esta externalizado, la función del funcionario es gestionar esas tareas.
+* Servicio técnico de comunicaciones también externalizado, mas funciones de gestion y coordinación.
+* Posibilidad de cambio de departamento internamente
+* Teletrabajo 20%, hay excepciones en casos especificos donde se concede algún dia mas.
+* Despachos compartidos
 #### 2. Movilidad a provincias
 Mediante concurso
-#### 3. Ubicación de los Servicios TIC
+#### 3. Lugar de Trabajo
 José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)	
 ## Ministerio de Trabajo y Economía Social 🐧 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
