@@ -197,7 +197,7 @@ Calle Amador de los Ríos 7
       *No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
 #### Ubicación y transporte público
 * Nuevos Ministerios (plaza san juan de la cruz 10). Inline-style: 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+![alt text](https://www.metromadrid.es/sites/default/files/styles/photogrid_800x600/public/web/imagenes/Logotipo-Metro_Principal_RGB_0.png?itok=FfuEYh-h "Logo Title Text 1")
 #### Niveles, Productividades y bufandas
 * Nivel de entrada 15
 * No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
