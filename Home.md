@@ -47,30 +47,16 @@ Paseo De la Castellana 3
 [Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
 Servicios Centrales y delegaciones y subdelegaciones de Gobierno
 
-* Centro de trabajo en SSCC, a los dos años es posible moverse por concurso a subdelegaciones y delegaciones.
-* 37,5 horas sin productividad
-* En la incorporación, rotan a las personas por los distintos grupos para encontrarle el mejor sitio al que se adapte el perfil de cada uno.
 * Mayoritariamente trabajo de gestión, poco trabajo técnico
-* TAI para gestionar/coordinar/planificar 
+* gestionar/coordinar/planificar 
 * Comunicaciones/sistemas/Cau externalizado
-* Posibilidad de cambio de departamento/proyecto dentro de SSCC
-* Teletrabajo 20%, hay excepciones en casos especificos donde se concede algún dia mas.
-* 1 día a la semana (siempre el mismo, aunque puede cambiarse, volviendo a realizar la petición) o trabajar las tardes
-* Despachos compartidos
-
-#### 3. Lugar de Trabajo
+#### 3. Ubicación y transporte público
 José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)
-#### Tema económico
+#### Nivel,Productividades y bufandas
 * Nivel de entrada 16
 * promoción a niveles superiores (indican como ejemplo la promo anterior)	
 * Productividad de 250€ (no es inmediato, sobre un par de meses)
 * 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
-#### Otros
-* Vacaciones: Más o menos flexibles en el tema Vacaciones respecto a otros organismos.
-* Nivel de ruido bajo.
-* No tienen cafetería/ comedor
-* Ayudas plan de acción social del Ministerio (estudios, temas médicos, etc)
-* Parking en Calle Manuel Cortina, 2.
 
 
 
