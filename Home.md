@@ -82,15 +82,21 @@ Paseo de la Castellana 63
 #### HORARIO
 
 ###### Horario solo de mañana:
-
-Jornada semanal regular: 35 horasJornada verano: 32,5 horas.Parte fija: de 9:00 a 14:00 horas.Parte variable: de 7:00 a 9:00 horas y de 14:00 a 15:00 horas.
+Jornada semanal regular: 35 horas
+Jornada verano: 32,5 horas.
+Parte fija: de 9:00 a 14:00 horas.
+Parte variable: de 7:00 a 9:00 horas y de 14:00 a 15:00 horas.
 
 ###### Horario de mañana y tarde (productividad):
-
-Jornada semanal regular: 37,5 horasJornada verano: 35 horas.Parte fija: de 9:00 a 14:30 horas.Parte variable: de 7:00 a 9:00 horas, de 14:30 a 15:30 horas y de 16:00 a 19:00 horas.
+Jornada semanal regular: 37,5 horas
+Jornada verano: 35 horas.
+Parte fija: de 9:00 a 14:30 horas.
+Parte variable: de 7:00 a 9:00 horas, de 14:30 a 15:30 horas y de 16:00 a 19:00 horas.
 
 #### PRODUCTIVIDAD:
-Se conceden cuando el usuario puede realizar su trabajo de forma autónoma (2-3 meses).No se conceden nuevas productividades durante el periodo de verano (junio-septiembre), pero si ya se tiene concedida se percibeAl menos 2 tardes/semana (en verano no).Hay que realizar al menos 2,5 h/semana a partir de las 16h para considerar efectiva la productividad
+Se conceden cuando el usuario puede realizar su trabajo de forma autónoma (2-3 meses).No se conceden nuevas productividades durante el periodo de verano (junio-septiembre), pero si ya se tiene concedida se percibe.
+Al menos 2 tardes/semana (en verano no).
+Hay que realizar al menos 2,5 h/semana a partir de las 16h para considerar efectiva la productividad
 
 #### TELETRABAJO
 1 día/semana o bien las tardes.
