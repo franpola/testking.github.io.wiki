@@ -1,58 +1,111 @@
 ## Ministerio de Sanidad
 Paseo del Prado 18 - 20
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ## Ministerio de Derechos Sociales y Agenda 2030
 Paseo Del Prado 18 - 20
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ## Ministerio de Consumo								
-Paseo del Prado 18 - 22		
+Paseo del Prado 18 - 22	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas		
 ## Ministerio de Igualdad								
-Calle Alcalá 37		
+Calle Alcalá 37	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas		
 ## Presidencia del Gobierno								
-Avenida Puerta de Hierro S/N		
+Avenida Puerta de Hierro S/N
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática								
-Avenida Puerta de Hierro S/N		
+Avenida Puerta de Hierro S/N
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio de Agricultura, Pesca y Alimentación								
-Paseo de la Infanta Isabel 1		
+Paseo de la Infanta Isabel 1
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio de Defensa								
-Paseo De la Castellana 109		
+Paseo De la Castellana 109
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio de Industria, Comercio y Turismo								
-Paseo de la Castellana 160		
+Paseo de la Castellana 160
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio de Asuntos Económicos y Transformación Digital								
 Paseo de la Castellana 162		
 SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
-
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ## Ministerio de Ciencia e Innovación								          
-Paseo de la Castellana 162		
+Paseo de la Castellana 162
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio de Asuntos Exteriores, Unión Europea y Cooperación 🐧 🐟 						
 Plaza De la Provincia 1
-[Resúmenes](https://drive.google.com/drive/folders/1cQakx-X6AVEle8C5v0a7qUsY0Lp0tTzx)		
+[Resúmenes](https://drive.google.com/drive/folders/1cQakx-X6AVEle8C5v0a7qUsY0Lp0tTzx)	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas		
 ## Ministerio de Cultura y Deporte								          
-Plaza Del Rey 1		
+Plaza Del Rey 1	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas		
 ## Ministerio de Educación y Formación Profesional 🐧 🐟 						
 Calle Alcalá 34	
 [Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ## Ministerio de Hacienda y Función Pública								  
 Calle Alcalá 5										
 ### Intervención General de la Administración del Estado						  
 Calle Mateo Inurria 15
 [Resumen](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ### Subdirección General de Tecnologías de la Información y de las Comunicaciones			
 Calle Alcala 9 [Resúmenes](https://drive.google.com/drive/folders/1I_vs5z8gk2tLzGg-53tWtHjF0Gp71MKL)
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ## Ministerio de Inclusión, Seguridad Social y Migraciones						
-Calle Jose Abascal 39		
+Calle Jose Abascal 39	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas		
 ## Ministerio de Justicia								                 
 Calle San Bernardo 45		
-[Información](https://drive.google.com/file/d/1OiLBZ2fY3W2BCY_x2MrJe35r0VM94-9r/view?usp=drivesdk)	
+[Información](https://drive.google.com/file/d/1OiLBZ2fY3W2BCY_x2MrJe35r0VM94-9r/view?usp=drivesdk)
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 ## Ministerio de Política Territorial								          
 Paseo De la Castellana 3
 [Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
 Servicios Centrales y delegaciones y subdelegaciones de Gobierno
-
+#### Funciones
 * Mayoritariamente trabajo de gestión, poco trabajo técnico
 * gestionar/coordinar/planificar 
 * Comunicaciones/sistemas/Cau externalizado
-#### 3. Ubicación y transporte público
+#### Ubicación y transporte público
 José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)
-#### Nivel,Productividades y bufandas
+#### Niveles,Productividades y bufandas
 * Nivel de entrada 16
 * promoción a niveles superiores (indican como ejemplo la promo anterior)	
 * Productividad de 250€ (no es inmediato, sobre un par de meses)
@@ -64,7 +117,9 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 ## Ministerio de Trabajo y Economía Social 🐧 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 Paseo de la Castellana 63
-
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
 #### HORARIO
 
 ###### Horario solo de mañana:
@@ -111,11 +166,23 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 		
 ## Ministerio de Transportes, Movilidad y Agenda Urbana							
 Paseo de la Castellana 67
-[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)		
+[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas		
 ## Ministerio de Universidades								                  
-Paseo de la Castellana 162		
+Paseo de la Castellana 162
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio del Interior								                  
-Calle Amador de los Ríos 7		
+Calle Amador de los Ríos 7
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas			
 ## Ministerio para la Transición Ecológica y el Reto Demográfico🐧				
 Plaza San Juan de la Cruz 10
-[Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)	
+[Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles,Productividades y bufandas	
