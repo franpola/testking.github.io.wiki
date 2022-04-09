@@ -184,10 +184,26 @@ Calle Amador de los Ríos 7
 Plaza San Juan de la Cruz 10
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
+* Se dividirá entre sistemas y desarrollo dependiendo de los perfiles, no hay un número fijo para cada una.
+    * Se tendrá en cuenta, en la medida de lo posible, el curriculum y el perfil de las personas
+* Tecnologías desarrollo: 
+     * Java y .NET.
+     * No hay prácticamente desarrollo propio.
+     * GIS, Desarrollo web, SAP
+* Tecnologías Sistemas/Comunicaciones/Seguridad
+     * Cisco, Checkpoint (clúster vpn), Fortinet, voip
+     * Poco Linux y mucho Windows
+     * *en redes seremos bienvenidos*
+
+* Trabajo mixto entre gestión y "cacharrear".
+      *No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
 #### Ubicación y transporte público
+* Nuevos Ministerios (plaza san juan de la cruz 10).
 #### Niveles, Productividades y bufandas
+* Nivel de entrada 15
 * No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
   * 2 Tardes hasta las 18:00, 40 horas.
   * Sobre 200 euros brutos (no están seguros) depende del nivel.
 * Bufandas en julio y en diciembre (si hay dinero).
+* Por ahora es fácil promocionar, pero depende de que haya plazas libres. Los TAI de última convocatoria subieron a niveles 18 y 20.
 	
