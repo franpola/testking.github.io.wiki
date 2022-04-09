@@ -95,13 +95,22 @@ Calle Jose Abascal 39
 #### Funciones
 #### Ubicación y transporte público
 #### Niveles,Productividades y bufandas		
-## Ministerio de Justicia								                 
+## Ministerio de Justicia
+<details>
+  <summary>Notas de las Entrevistas</summary>
+								                 
 Calle San Bernardo 45		
 [Información](https://drive.google.com/file/d/1OiLBZ2fY3W2BCY_x2MrJe35r0VM94-9r/view?usp=drivesdk)
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles,Productividades y bufandas	
-## Ministerio de Política Territorial								          
+#### Niveles,Productividades y bufandas
+
+</details>	
+
+## Ministerio de Política Territorial
+<details>
+  <summary>Notas de las Entrevistas</summary>
+								          
 Paseo De la Castellana 3
 [Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
 Servicios Centrales y delegaciones y subdelegaciones de Gobierno
@@ -118,9 +127,12 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 * 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
 
 
+</details>
 
-
-## Ministerio de Trabajo y Economía Social 🐧 								  
+## Ministerio de Trabajo y Economía Social 🐧 
+<details>
+  <summary>Notas de las Entrevistas</summary>
+								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 Paseo de la Castellana 63
 #### Funciones
@@ -169,23 +181,42 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 ¿El edificio está preparado para el acceso de personas con problemas de movilidad? Sí
 #### OTROS
 ¿Hay previsiones de cambio de sede a corto o medio plazo? NoAparte de lo que ofrece el INAP, ¿hay formación específica para puestos TIC? Sí
+
+</details>
 		
-## Ministerio de Transportes, Movilidad y Agenda Urbana							
+## Ministerio de Transportes, Movilidad y Agenda Urbana	
+<details>
+  <summary>Notas de las Entrevistas</summary>						
 Paseo de la Castellana 67
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles, Productividades y bufandas		
+#### Niveles, Productividades y bufandas
+
+</details>
+		
 ## Ministerio de Universidades								                  
 Paseo de la Castellana 162
+<details>
+  <summary>Notas de las Entrevistas</summary>
+
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles, Productividades y bufandas			
-## Ministerio del Interior								                  
+#### Niveles, Productividades y bufandas
+
+</details>
+			
+## Ministerio del Interior
+<details>
+  <summary>Notas de las Entrevistas</summary>								                  
+
+#### Funciones
+#### Ubicación y transporte público
 Calle Amador de los Ríos 7
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas			
+#### Niveles, Productividades y bufandas
+
+</details>
+			
 ## Ministerio para la Transición Ecológica y el Reto Demográfico🐧
 <details>
   <summary>Notas de las Entrevistas</summary>
