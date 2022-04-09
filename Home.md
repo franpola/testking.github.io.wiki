@@ -1,8 +1,14 @@
 ## Ministerio de Sanidad
-Paseo del Prado 18 - 20
+<details>
+  <summary>Notas de las Entrevistas</summary>
+
 #### Funciones
 #### Ubicación y transporte público
+Paseo del Prado 18 - 20
 #### Niveles,Productividades y bufandas	
+
+</details>
+
 ## Ministerio de Derechos Sociales y Agenda 2030
 Paseo Del Prado 18 - 20
 #### Funciones
@@ -180,7 +186,10 @@ Calle Amador de los Ríos 7
 #### Funciones
 #### Ubicación y transporte público
 #### Niveles, Productividades y bufandas			
-## Ministerio para la Transición Ecológica y el Reto Demográfico🐧				
+## Ministerio para la Transición Ecológica y el Reto Demográfico🐧
+<details>
+  <summary>Notas de las Entrevistas</summary>
+			
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
 * Se dividirá entre sistemas y desarrollo dependiendo de los perfiles, no hay un número fijo para cada una.
@@ -196,8 +205,7 @@ Calle Amador de los Ríos 7
 * Trabajo mixto entre gestión y "cacharrear".
       *No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
 #### Ubicación y transporte público
-* Nuevos Ministerios (plaza san juan de la cruz 10). Inline-style: 
-![alt text](https://www.metromadrid.es/sites/default/files/styles/photogrid_800x600/public/web/imagenes/Logotipo-Metro_Principal_RGB_0.png?itok=FfuEYh-h "Logo Title Text 1")
+* Nuevos Ministerios (plaza san juan de la cruz 10).
 #### Niveles, Productividades y bufandas
 * Nivel de entrada 15
 * No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
@@ -205,4 +213,8 @@ Calle Amador de los Ríos 7
   * Sobre 200 euros brutos (no están seguros) depende del nivel.
 * Bufandas en julio y en diciembre (si hay dinero).
 * Por ahora es fácil promocionar, pero depende de que haya plazas libres. Los TAI de última convocatoria subieron a niveles 18 y 20.
-	
+#### Más
+* formación cortita, pequeñas charlas de normas de funcionario
+* lo bueno de pillar este ministerio es que esta creciendo y hay muchos huecos que podremos ir cubriendo subiendo de nivel
+
+</details>
