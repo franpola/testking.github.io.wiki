@@ -119,7 +119,7 @@ SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHon
 Paseo de la Castellana 63
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles,Productividades y bufandas	
+#### Niveles, Productividades y bufandas	
 #### HORARIO
 
 ###### Horario solo de mañana:
@@ -169,20 +169,25 @@ Paseo de la Castellana 67
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles,Productividades y bufandas		
+#### Niveles, Productividades y bufandas		
 ## Ministerio de Universidades								                  
 Paseo de la Castellana 162
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles,Productividades y bufandas			
+#### Niveles, Productividades y bufandas			
 ## Ministerio del Interior								                  
 Calle Amador de los Ríos 7
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles,Productividades y bufandas			
+#### Niveles, Productividades y bufandas			
 ## Ministerio para la Transición Ecológica y el Reto Demográfico🐧				
 Plaza San Juan de la Cruz 10
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
 #### Ubicación y transporte público
-#### Niveles,Productividades y bufandas	
+#### Niveles, Productividades y bufandas
+* No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
+  * 2 Tardes hasta las 18:00, 40 horas.
+  * Sobre 200 euros brutos (no están seguros) depende del nivel.
+* Bufandas en julio y en diciembre (si hay dinero).
+	
