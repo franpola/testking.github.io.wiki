@@ -181,7 +181,6 @@ Calle Amador de los Ríos 7
 #### Ubicación y transporte público
 #### Niveles, Productividades y bufandas			
 ## Ministerio para la Transición Ecológica y el Reto Demográfico🐧				
-Plaza San Juan de la Cruz 10
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
 * Se dividirá entre sistemas y desarrollo dependiendo de los perfiles, no hay un número fijo para cada una.
@@ -191,14 +190,14 @@ Plaza San Juan de la Cruz 10
      * No hay prácticamente desarrollo propio.
      * GIS, Desarrollo web, SAP
 * Tecnologías Sistemas/Comunicaciones/Seguridad
-     * Cisco, Checkpoint (clúster vpn), Fortinet, voip
+     * Cisco, Checkpoint (clúster vpn), Fortinet, VoIP
      * Poco Linux y mucho Windows
      * *en redes seremos bienvenidos*
-
 * Trabajo mixto entre gestión y "cacharrear".
       *No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
 #### Ubicación y transporte público
-* Nuevos Ministerios (plaza san juan de la cruz 10).
+* Nuevos Ministerios (plaza san juan de la cruz 10). Inline-style: 
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
 #### Niveles, Productividades y bufandas
 * Nivel de entrada 15
 * No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
