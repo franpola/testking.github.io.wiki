@@ -94,6 +94,7 @@ Paseo de la Castellana 162
 * Se ficha online
 * Rpt de 70 funcionarios, 49 ocupados. Aproximadamente 18 TAI.
 * 1 día de teletrabajo o las dos tardes.
+* Dan servicio a 1000 usuarios.
 #### Ubicación y transporte público
 * Calle José Abascal 39
 * Agustín de Betancourt,11
