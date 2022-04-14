@@ -1,4 +1,23 @@
 <details>
+  <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
+								
+SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
+#### Funciones
+#### Ubicación y transporte público
+* Paseo de la Castellana 162
+* Metro Cuzco
+#### Niveles, Productividades y bufandas
+</details>
+
+<details>
+  <summary><strong>Entrevista #13 - 12/4/20 10:00 - Ministerio de Ciencia e Innovación</strong></summary>
+								          
+Paseo de la Castellana 162
+#### Presentación y Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas
+</details>
+<details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
 #### Funciones
@@ -79,23 +98,17 @@ Paseo de la Castellana 160
 </details>	
 
 <details>
-  <summary><strong>Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
+  <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
 								
-Paseo de la Castellana 162		
 SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
 #### Funciones
 #### Ubicación y transporte público
+* Paseo de la Castellana 162
+* Metro Cuzco
 #### Niveles, Productividades y bufandas
 </details>
 	
-<details>
-  <summary><strong>Ministerio de Ciencia e Innovación</strong></summary>
-								          
-Paseo de la Castellana 162
-#### Presentación y Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
+
 						
 <details>
   <summary><strong>Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
@@ -305,7 +318,7 @@ Calle Amador de los Ríos 7
 </details>
 			
 <details>
-  <summary><strong>Entrevista #7 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
+  <summary><strong>Entrevista #7 - 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
 			
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
