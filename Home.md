@@ -78,7 +78,42 @@ Paseo de la Castellana 162
 * Aparte de las pagas extras se da productividad adicional en fin de año con respecto al dinero que quede y suele ser bastante decente, al margen de gratificaciones por trabajo excepcional.	
 </details>
 
-# Nuevos Ministerios	
+# Nuevos Ministerios
+<details>
+   <summary><strong>Entrevista #14 - 13/04/20 - Ministerio de Inclusión, Seguridad Social y Migraciones</strong></summary>						
+
+#### Funciones
+* Plazas: 11 plazas se han pedido
+* Horario: 37.5h o 40h semanales
+    * Horario flexible entre las 7.00 - 7.30 a 18:00.
+    * El horario obligatorio es de 9:00 a 14:30.
+*  No se hacen guardias
+* Trabajo: Se hará una entrevista y se tendrá el cuenta el curriculum para repartir los puestos, dentro de las necesidades del organismo.
+* El trabajo es de gestión, no técnico, aunque si quieres hacer trabajo técnico se puede estudiar, hay funcionarios haciendo trabajo técnico en la unidad.
+* Tienen necesidad de personal de sistemas, pero no hay problema en ubicarte en desarrollo si eres de desarrollo
+* Se ficha online
+* Rpt de 70 funcionarios, 49 ocupados. Aproximadamente 18 TAI.
+* 1 día de teletrabajo o las dos tardes.
+#### Ubicación y transporte público
+* Calle José Abascal 39
+* Agustín de Betancourt,11
+* Agustín de Betancourt,19 (Sistemas)
+* Metro Nuevos Ministerios
+#### Niveles, Productividades y bufandas
+* Nivel de entrada 15	
+* Especial dedicación: No la dan de entrada, suele esperar un poco para concederla. La dan de un día para otro en cuanto te la conceden.
+* 2 Tardes hasta las 18:00 de la tarde.
+* 235.74 euros brutos al mes. Aumenta conforme aumenta el nivel
+* <strong>Hay plazas libres de nivel 18.</strong>
+* El ministerio tiene 2 bufandas, en mayo y en noviembre.
+    * No se reparte de la misma forma para todos los niveles.
+* Se premia el trabajo, no la antigüedad, a la hora de promocionar.
+  * Primero se da en comisión de servicio, después sacarán el concurso para obtener la plaza
+  * El compañero de la promoción pasada que estaba en la reunión acaba de subir al 18, también hay gente en niveles 22
+
+
+</details>
+	
 <details>
   <summary><strong>Entrevista #7 - 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
 			
@@ -116,9 +151,8 @@ Paseo de la Castellana 162
 </details>
 
 <details>
-  <summary><strong>Ministerio de Transportes, Movilidad y Agenda Urbana</strong></summary>
+  <summary><strong>Entrevista #4 - 5/4/20 16:20 - Ministerio de Transportes, Movilidad y Agenda Urbana</strong></summary>
 						
-
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
 #### Funciones
 * depende de la Secretaría General de Transporte y Movilidad, dentro de la Secretaría de Estado de Infraestructuras, Transportes y vivienda
@@ -132,8 +166,6 @@ Paseo de la Castellana 162
 * Existe un CAU compartido para todo el Ministerio.
 * Generosa oferta de servicios, dentro del complejo de Nuevos Ministerios: parking, guardería, comedor + cafetería, peluquería, buenas comunicaciones (metro, renfe, ...)
 
-
-
 #### Ubicación y transporte público
 * Paseo de la Castellana 67
 #### Niveles, Productividades y bufandas
@@ -142,7 +174,54 @@ Paseo de la Castellana 162
 * Al ser un organismo pequeño las subidas de nivel son difíciles, al haber pocas plazas
 * Vacaciones: igual que en el resto de la AGE, 50% de los días de vacaciones a gastar en período de verano (mediados de Junio a mediados de Septiembre)
 
+</details>
 
+<details>
+  <summary><strong>Cuestionario #1 - Ministerio de Trabajo y Economía Social</strong></summary>
+								  
+SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
+
+###### Horario solo de mañana:
+* Jornada semanal regular: 35 horas
+* Jornada verano: 32,5 horas.
+* Parte fija: de 9:00 a 14:00 horas.
+* Parte variable: de 7:00 a 9:00 horas y de 14:00 a 15:00 horas.
+
+###### Horario de mañana y tarde (productividad):
+* Jornada semanal regular: 37,5 horas
+* Jornada verano: 35 horas.
+* Parte fija: de 9:00 a 14:30 horas.
+* Parte variable: de 7:00 a 9:00 horas, de 14:30 a 15:30 horas y de 16:00 a 19:00 horas.
+
+#### PRODUCTIVIDAD:
+Se conceden cuando el usuario puede realizar su trabajo de forma autónoma (2-3 meses).No se conceden nuevas productividades durante el periodo de verano (junio-septiembre), pero si ya se tiene concedida se percibe.
+Al menos 2 tardes/semana (en verano no).
+Hay que realizar al menos 2,5 h/semana a partir de las 16h para considerar efectiva la productividad
+
+#### TELETRABAJO
+1 día/semana o bien las tardes.
+Pendientes de la aprobación del RD de Función Pública y la posterior adaptación del mismo al Departamento
+
+#### NIVEL
+Nivel de entrada: el que establezca Función Pública en las plazas que ofrece. No depende de nuestro Organismo.
+
+#### SALARIO
+Sueldo bruto aproximado nada más entrar:
+Las cuantías de sueldo y complemento de destino se establecen por Ley de Presupuestos Generales del Estado.El complemento específico dependerá de la plaza asignada a cada uno entre las ofertadas por Función Pública.
+
+#### SERVICIOS
+Parking: Sí
+Comedor/cafetería: Sí
+Otros servicios: Correos
+
+#### VACACIONES
+Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero de 2019 de la SEFP por la que se dictan instrucciones sobre jornada y horarios de trabajo del personal al servicio de la Administración General del Estado y sus organismos públicos.
+#### INCORPORACIÓN
+¿Hay formación obligatoria al incorporarnos? No.
+#### CUPO DE DISCAPACIDAD
+¿El edificio está preparado para el acceso de personas con problemas de movilidad? Sí
+#### OTROS
+¿Hay previsiones de cambio de sede a corto o medio plazo? No  Aparte de lo que ofrece el INAP, ¿hay formación específica para puestos TIC? Sí
 
 </details>
 
@@ -214,14 +293,6 @@ Calle Alcalá 9
 </details>
 	
 <details>
-   <summary><strong>Ministerio de Inclusión, Seguridad Social y Migraciones</strong></summary>						
-Calle José Abascal 39	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas	
-</details>
-
-<details>
   <summary><strong>Ministerio de Justicia</strong></summary>
 								                 
 	
@@ -251,59 +322,7 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 * 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
 </details>
 
-<details>
-  <summary>Ministerio de Trabajo y Economía Social 🐧</summary>
-								  
-SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
-Paseo de la Castellana 63
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas	
-#### HORARIO
 
-###### Horario solo de mañana:
-* Jornada semanal regular: 35 horas
-* Jornada verano: 32,5 horas.
-* Parte fija: de 9:00 a 14:00 horas.
-* Parte variable: de 7:00 a 9:00 horas y de 14:00 a 15:00 horas.
-
-###### Horario de mañana y tarde (productividad):
-* Jornada semanal regular: 37,5 horas
-* Jornada verano: 35 horas.
-* Parte fija: de 9:00 a 14:30 horas.
-* Parte variable: de 7:00 a 9:00 horas, de 14:30 a 15:30 horas y de 16:00 a 19:00 horas.
-
-#### PRODUCTIVIDAD:
-Se conceden cuando el usuario puede realizar su trabajo de forma autónoma (2-3 meses).No se conceden nuevas productividades durante el periodo de verano (junio-septiembre), pero si ya se tiene concedida se percibe.
-Al menos 2 tardes/semana (en verano no).
-Hay que realizar al menos 2,5 h/semana a partir de las 16h para considerar efectiva la productividad
-
-#### TELETRABAJO
-1 día/semana o bien las tardes.
-Pendientes de la aprobación del RD de Función Pública y la posterior adaptación del mismo al Departamento
-
-#### NIVEL
-Nivel de entrada: el que establezca Función Pública en las plazas que ofrece. No depende de nuestro Organismo.
-
-#### SALARIO
-Sueldo bruto aproximado nada más entrar:
-Las cuantías de sueldo y complemento de destino se establecen por Ley de Presupuestos Generales del Estado.El complemento específico dependerá de la plaza asignada a cada uno entre las ofertadas por Función Pública.
-
-#### SERVICIOS
-Parking: Sí
-Comedor/cafetería: Sí
-Otros servicios: Correos
-
-#### VACACIONES
-Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero de 2019 de la SEFP por la que se dictan instrucciones sobre jornada y horarios de trabajo del personal al servicio de la Administración General del Estado y sus organismos públicos.
-#### INCORPORACIÓN
-¿Hay formación obligatoria al incorporarnos? No.
-#### CUPO DE DISCAPACIDAD
-¿El edificio está preparado para el acceso de personas con problemas de movilidad? Sí
-#### OTROS
-¿Hay previsiones de cambio de sede a corto o medio plazo? NoAparte de lo que ofrece el INAP, ¿hay formación específica para puestos TIC? Sí
-
-</details>
 		
 <details>
   <summary><strong>Ministerio de Universidades</strong></summary>
