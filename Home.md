@@ -1,3 +1,4 @@
+# Barrio del Pilar
 <details>
   <summary><strong>Entrevista #9 - 7/4/20 17:00 - IMSERSO</strong></summary>
 								
@@ -9,6 +10,7 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 #### Niveles, Productividades y bufandas
 </details>
 
+# Cuzco
 <details>
   <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
 								
@@ -29,6 +31,7 @@ Paseo de la Castellana 162
 #### Niveles, Productividades y bufandas
 </details>
 
+# Linea 9
 <details>
   <summary><strong>Entrevista #6 - 6/4/20 17:30 - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
 	
@@ -76,14 +79,6 @@ Paseo de la Castellana 162
 </details>
 	
 <details>
-  <summary><strong>Ministerio de Cultura y Deporte</strong></summary>
-  								          
-Plaza Del Rey 1	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
-<details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
 #### Funciones
@@ -92,49 +87,7 @@ Paseo del Prado 18 - 20
 #### Niveles, Productividades y bufandas
 	
 </details>
-
-<details>
-  <summary><strong>Ministerio de Derechos Sociales y Agenda 2030</strong></summary>
-
-Paseo Del Prado 18 - 20
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
-	
-<details>
-  <summary><strong>Ministerio de Consumo</strong></summary>
-								
-Paseo del Prado 18 - 22	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
 		
-<details>
-  <summary><strong>Ministerio de Igualdad</strong></summary>								
-Calle Alcalá 37	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
-		
-<details>
-  <summary><strong>Presidencia del Gobierno</strong></summary>								
-Avenida Puerta de Hierro S/N
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas	
-</details>
-		
-<details>
-  <summary><strong>Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática</strong></summary>
-								
-Avenida Puerta de Hierro S/N
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>		
 
 <details>
   <summary><strong>Ministerio de Agricultura, Pesca y Alimentación</strong></summary>								
@@ -161,22 +114,7 @@ Paseo de la Castellana 160
 #### Funciones
 #### Ubicación y transporte público
 #### Niveles, Productividades y bufandas	
-</details>	
-
-<details>
-  <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
-								
-SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
-#### Funciones
-#### Ubicación y transporte público
-* Paseo de la Castellana 162
-* Metro Cuzco
-#### Niveles, Productividades y bufandas
 </details>
-	
-
-						
-
 		
 <details>
   <summary><strong>Ministerio de Educación y Formación Profesional</strong></summary> 🐧 🐟 		
@@ -190,22 +128,21 @@ Calle Alcalá 34
 
 <details>
   <summary><strong>Ministerio de Hacienda y Función Pública</strong></summary>
-    <details> 
-    <summary><strong>Intervención General de la Administración del Estado</strong></summary>								  															  [Resumen](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
-### Funciones
-*Ubicación y transporte público
-*Niveles, Productividades y bufandas	
-</details>
 
-<details>
-   <summary><strong>Subdirección General de Tecnologías de la Información y de las Comunicaciones</strong></summary>
+     #### Intervención General de la Administración del Estado [Notas](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
+
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas	
+
+     2. <strong>Subdirección General de Tecnologías de la Información y de las Comunicaciones</strong>
 			
 [Resúmenes](https://drive.google.com/drive/folders/1I_vs5z8gk2tLzGg-53tWtHjF0Gp71MKL)
+
 #### Funciones
 #### Ubicación y transporte público
 Calle Alcalá 9
 #### Niveles, Productividades y bufandas
-</details>
 </details>
 	
 <details>
