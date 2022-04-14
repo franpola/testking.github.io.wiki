@@ -10,6 +10,19 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 #### Niveles, Productividades y bufandas
 </details>
 
+# Plaza de Castilla
+
+<details> 
+<summary><strong>Entrevista #3 - 4/4/2020 17:00 -  Ministerio de Hacienda y Función Pública - IGAE</strong></summary>
+
+[Notas](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
+
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas
+
+</details>
+
 # Cuzco
 <details>
   <summary><strong>Entrevista #1 - 7/4/20 10:00 - Ministerio de Asuntos Económicos y Transformación Digital</strong></summary>
@@ -178,7 +191,7 @@ Paseo de la Castellana 162
 </details>
 
 <details>
-  <summary><strong>Cuestionario #1 - Ministerio de Trabajo y Economía Social</strong></summary>
+  <summary><strong>Cuestionario - Ministerio de Trabajo y Economía Social</strong></summary>
 								  
 SGTIC [Cuestionario](https://docs.google.com/document/d/1VInYDvZ5x449HSR9BXGbHont7-0m_ErE/edit?usp=drivesdk&ouid=113522589589695841092&rtpof=true&sd=true)
 
@@ -228,7 +241,11 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 # Arturo Soria
 
-<
+<details>
+  <summary><strong>Ministerio de Interior - DGT</strong></summary>
+
+
+</details>
 # Centro
 
 <details>
