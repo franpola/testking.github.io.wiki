@@ -226,6 +226,8 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 </details>
 
+# Centro
+
 <details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
