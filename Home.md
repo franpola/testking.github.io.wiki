@@ -77,7 +77,75 @@ Paseo de la Castellana 162
 * Salario bruto nada más entrar: Parte público tabla C1 = Salario Base + CD + CE + Productividad.
 * Aparte de las pagas extras se da productividad adicional en fin de año con respecto al dinero que quede y suele ser bastante decente, al margen de gratificaciones por trabajo excepcional.	
 </details>
-	
+
+# Nuevos Ministerios	
+<details>
+  <summary><strong>Entrevista #7 - 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
+			
+[Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
+#### Funciones
+* Se dividirá entre sistemas y desarrollo dependiendo de los perfiles, no hay un número fijo para cada una.
+    * Se tendrá en cuenta, en la medida de lo posible, el curriculum y el perfil de las personas
+* Tecnologías desarrollo: 
+     * Java y .NET.
+     * No hay prácticamente desarrollo propio.
+     * GIS, Desarrollo web, SAP
+* Tecnologías Sistemas/Comunicaciones/Seguridad
+     * Cisco, Checkpoint (clúster vpn), Fortinet, VoIP
+     * Poco Linux y mucho Windows
+     * *en redes seremos bienvenidos*
+     * ***+2 Trabajo mixto entre gestión y "cacharrear".*** 
+     * No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
+#### Ubicación y transporte público
+* Nuevos Ministerios (plaza san juan de la cruz 10).
+* Distancia aproximada 3,2km 
+* Metro Nuevos Ministerios
+* Buses directos 27,147
+* ***+2 Tiempo aproximado 30-35 minutos***
+#### Niveles, Productividades y bufandas
+* Nivel de entrada 15
+* No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
+  * 2 Tardes hasta las 18:00, 40 horas.
+  * Sobre 200 euros brutos (no están seguros) depende del nivel.
+* Bufandas en julio y en diciembre (si hay dinero).
+* Por ahora es fácil promocionar, pero depende de que haya plazas libres. Los TAI de última convocatoria subieron a niveles 18 y 20.
+#### Más
+* formación cortita, pequeñas charlas de normas de funcionario
+* lo bueno de pillar este ministerio es que esta creciendo y hay muchos huecos que podremos ir cubriendo subiendo de nivel
+
+</details>
+
+<details>
+  <summary><strong>Ministerio de Transportes, Movilidad y Agenda Urbana</strong></summary>
+						
+
+[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
+#### Funciones
+* depende de la Secretaría General de Transporte y Movilidad, dentro de la Secretaría de Estado de Infraestructuras, Transportes y vivienda
+* Entrevista con: Lourdes Chocano Higueras (Subdirectora Gral Adjunta) y Jorge Fombelle Mourelle (Jefe de área de Informática)
+* El área de informática emplea a 16 funcionarios + servicios externos
+* Tienen intención de pedir 2 puestos TAI
+* Es un departamento pequeño, con recursos limitados, calificable como familiar, ambiente tranquilo
+* Colaboran estrechamente con la Subdirección General de Tecnología del Ministerio.
+* Tareas principales del área: En desarrollo  de aplicaciones (Java + Oracle + JBoss, apps web), relacionadas con las autorizaciones y títulos habilitantes para la prestación de los servicios de transporte por carretera o elaboración de registros generales y bases de datos de los servicios de transporte por ferrocarril y carretera,
+* en menor medida se dedican a labores de seguridad y sistemas.
+* Existe un CAU compartido para todo el Ministerio.
+* Generosa oferta de servicios, dentro del complejo de Nuevos Ministerios: parking, guardería, comedor + cafetería, peluquería, buenas comunicaciones (metro, renfe, ...)
+
+
+
+#### Ubicación y transporte público
+* Paseo de la Castellana 67
+#### Niveles, Productividades y bufandas
+* Salario: salario base TAI + complementos propios de nivel 15 + productividad por especial dedicación (2 tardes a la semana, ~300€/mes)
+* La productividad no se da de entrada, tiene que estar justificada. Suelen tenerla los niveles superiores.
+* Al ser un organismo pequeño las subidas de nivel son difíciles, al haber pocas plazas
+* Vacaciones: igual que en el resto de la AGE, 50% de los días de vacaciones a gastar en período de verano (mediados de Junio a mediados de Septiembre)
+
+
+
+</details>
+
 <details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
@@ -236,18 +304,6 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 ¿Hay previsiones de cambio de sede a corto o medio plazo? NoAparte de lo que ofrece el INAP, ¿hay formación específica para puestos TIC? Sí
 
 </details>
-
-<details>
-  <summary><strong>Ministerio de Transportes, Movilidad y Agenda Urbana</strong></summary>
-						
-
-[Enlace a apuntes reunión](https://drive.google.com/drive/folders/11v7esiJIWGGq53eN3AzmWW1NxrkvBath)	
-#### Funciones
-#### Ubicación y transporte público
-* Paseo de la Castellana 67
-#### Niveles, Productividades y bufandas
-
-</details>
 		
 <details>
   <summary><strong>Ministerio de Universidades</strong></summary>
@@ -267,38 +323,3 @@ Calle Amador de los Ríos 7
 #### Niveles, Productividades y bufandas
 </details>
 			
-<details>
-  <summary><strong>Entrevista #7 - 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
-			
-[Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
-#### Funciones
-* Se dividirá entre sistemas y desarrollo dependiendo de los perfiles, no hay un número fijo para cada una.
-    * Se tendrá en cuenta, en la medida de lo posible, el curriculum y el perfil de las personas
-* Tecnologías desarrollo: 
-     * Java y .NET.
-     * No hay prácticamente desarrollo propio.
-     * GIS, Desarrollo web, SAP
-* Tecnologías Sistemas/Comunicaciones/Seguridad
-     * Cisco, Checkpoint (clúster vpn), Fortinet, VoIP
-     * Poco Linux y mucho Windows
-     * *en redes seremos bienvenidos*
-     * ***+2 Trabajo mixto entre gestión y "cacharrear".*** 
-     * No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
-#### Ubicación y transporte público
-* Nuevos Ministerios (plaza san juan de la cruz 10).
-* Distancia aproximada 3,2km 
-* Metro Nuevos Ministerios
-* Buses directos 27,147
-* ***+2 Tiempo aproximado 30-35 minutos***
-#### Niveles, Productividades y bufandas
-* Nivel de entrada 15
-* No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
-  * 2 Tardes hasta las 18:00, 40 horas.
-  * Sobre 200 euros brutos (no están seguros) depende del nivel.
-* Bufandas en julio y en diciembre (si hay dinero).
-* Por ahora es fácil promocionar, pero depende de que haya plazas libres. Los TAI de última convocatoria subieron a niveles 18 y 20.
-#### Más
-* formación cortita, pequeñas charlas de normas de funcionario
-* lo bueno de pillar este ministerio es que esta creciendo y hay muchos huecos que podremos ir cubriendo subiendo de nivel
-
-</details>
