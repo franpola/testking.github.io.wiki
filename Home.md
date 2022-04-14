@@ -17,6 +17,61 @@ Paseo de la Castellana 162
 #### Ubicación y transporte público
 #### Niveles, Productividades y bufandas
 </details>
+
+<details>
+  <summary><strong>Entrevista #6 - 6/4/20 17:30 - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
+	
+#### Presentación y Funciones
+* Se lleva todo lo relacionado con las tecnologías del ministerio: (Redes, Sistemas, virtualización, VMWare, Seguridad, firewall, desarrollo informático, BD, programación)
+* Subdirección de 70-73 funcionarios
+* Presupuesto anual de 20M de euros (contratos de externalización).
+* Este año se dispone de la gestión de 60M adicionales con los fondos de recuperación y el año que viene idem.
+* Es un ministerio particular porque tiene muchas representaciones en el extranjero y por tanto, las comunicaciones y la seguridad son una parte bastante importante y siempre está al primer nivel, que tiene medidas de seguridad de primer nivel que no tienen otros ministerios, conexión segura, doble factor de autentificación, etc.
+* Cualquier perfil encontrará seguramente un lugar en el que se encuentre cómodo, al ser un ministerio muy grande.
+* Porcentajes de plazas desarrollo y sistemas: 30-35 en desarrollo y 30-35 en sistemas. Pero se pueden cambiar a funcionarios de un departamento a otro.
+* Reparto de plazas: Al entrar se pregunta qué preferencia hay además de las necesidades que hay en la subdirección. Puede ocurrir que por necesidades se le pida a alguien que entre en el sitio que no pidió, pero se le intenta pasar al sitio que pidió al cabo del año, porque lo importante es que esté contenta.
+* Tareas en cuanto a desarrollo: 196 aplicaciones.
+	- visados.
+	- aplicaciones para ciudadanos españoles en exterior (pasaportes, visados..).
+	- interrelación con la UE.
+	- Aplicaciones de información clasificada.(de todo, tareas de programación, diseño, gestión, desarrollo).
+
+* Tareas en cuanto a sistemas, comunicaciones y protección de información:
+	- Explotación.
+	- Operación del hardware.
+	- CPD.
+	- Sistemas Windows, Linux.
+	- BD
+	- Entornos de desarrollo de producción y ajustes y despliegues necesarios.
+	- Comunicaciones y videoconferencia.
+	- Comunicaciones en el interior (telefonía hacia el interior) y móviles.
+	- Teléfonos satelitales (normalmente para el exterior).
+	- En cuanto a comunicaciones con el exterior, también son Clientes al 90% del lote
+	  4 del contrato unificado de comunicaciones de la Admin del Estado. Lote de R
+	  internacional, dado que se tiene 226 representaciones en el exterior entre
+	  embajadas, consulados y otro tipo de sedes como representaciones permanentes.
+* Movilidad: Los C1 y A2 tienen oportunidades para irse al exterior, a otras sedes en el extranjero, pero deben haber estado previamente en el ministerio 2 años (sede central), y del mismo modo, cuando finalicen su misión, deben estar 2 años de nuevo en los servicios centrales.
+
+
+#### Ubicación y transporte público
+  * Plaza del Marqués de Salamanca, 8 - Barrio de Salamanca - Sede 1 Metro Nuñez de Balboa.
+  * Palacio de Santa Cruz, en el Palacio de las provincias, (Centro de Madrid) - Sede 2
+
+#### Niveles, Productividades y bufandas
+* Tardes y productividad: (Hay un documento) la productividad se da por defecto a no ser que no la quiera (2 tardes). En otros ministerios no es así.
+* Nivel de entrada: nivel 15, complemento específico es de 3.771,74 euros.
+* Salario bruto nada más entrar: Parte público tabla C1 = Salario Base + CD + CE + Productividad.
+* Aparte de las pagas extras se da productividad adicional en fin de año con respecto al dinero que quede y suele ser bastante decente, al margen de gratificaciones por trabajo excepcional.	
+</details>
+	
+<details>
+  <summary><strong>Ministerio de Cultura y Deporte</strong></summary>
+  								          
+Plaza Del Rey 1	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas
+</details>
 <details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
@@ -110,60 +165,7 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 	
 
 						
-<details>
-  <summary><strong>Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
-	
-#### Presentación y Funciones
-* Se lleva todo lo relacionado con las tecnologías del ministerio: (Redes, Sistemas, virtualización, VMWare, Seguridad, firewall, desarrollo informático, BD, programación)
-* Subdirección de 70-73 funcionarios
-* Presupuesto anual de 20M de euros (contratos de externalización).
-* Este año se dispone de la gestión de 60M adicionales con los fondos de recuperación y el año que viene idem.
-* Es un ministerio particular porque tiene muchas representaciones en el extranjero y por tanto, las comunicaciones y la seguridad son una parte bastante importante y siempre está al primer nivel, que tiene medidas de seguridad de primer nivel que no tienen otros ministerios, conexión segura, doble factor de autentificación, etc.
-* Cualquier perfil encontrará seguramente un lugar en el que se encuentre cómodo, al ser un ministerio muy grande.
-* Porcentajes de plazas desarrollo y sistemas: 30-35 en desarrollo y 30-35 en sistemas. Pero se pueden cambiar a funcionarios de un departamento a otro.
-* Reparto de plazas: Al entrar se pregunta qué preferencia hay además de las necesidades que hay en la subdirección. Puede ocurrir que por necesidades se le pida a alguien que entre en el sitio que no pidió, pero se le intenta pasar al sitio que pidió al cabo del año, porque lo importante es que esté contenta.
-* Tareas en cuanto a desarrollo: 196 aplicaciones.
-	- visados.
-	- aplicaciones para ciudadanos españoles en exterior (pasaportes, visados..).
-	- interrelación con la UE.
-	- Aplicaciones de información clasificada.(de todo, tareas de programación, diseño, gestión, desarrollo).
 
-* Tareas en cuanto a sistemas, comunicaciones y protección de información:
-	- Explotación.
-	- Operación del hardware.
-	- CPD.
-	- Sistemas Windows, Linux.
-	- BD
-	- Entornos de desarrollo de producción y ajustes y despliegues necesarios.
-	- Comunicaciones y videoconferencia.
-	- Comunicaciones en el interior (telefonía hacia el interior) y móviles.
-	- Teléfonos satelitales (normalmente para el exterior).
-	- En cuanto a comunicaciones con el exterior, también son Clientes al 90% del lote
-	  4 del contrato unificado de comunicaciones de la Admin del Estado. Lote de R
-	  internacional, dado que se tiene 226 representaciones en el exterior entre
-	  embajadas, consulados y otro tipo de sedes como representaciones permanentes.
-* Movilidad: Los C1 y A2 tienen oportunidades para irse al exterior, a otras sedes en el extranjero, pero deben haber estado previamente en el ministerio 2 años (sede central), y del mismo modo, cuando finalicen su misión, deben estar 2 años de nuevo en los servicios centrales.
-
-
-#### Ubicación y transporte público
-  * Plaza del Marqués de Salamanca, 8 - Barrio de Salamanca - Sede 1
-  * Palacio de Santa Cruz, en el Palacio de las provincias, (Centro de Madrid) - Sede 2
-
-#### Niveles, Productividades y bufandas
-* Tardes y productividad: (Hay un documento) la productividad se da por defecto a no ser que no la quiera (2 tardes). En otros ministerios no es así.
-* Nivel de entrada: nivel 15, complemento específico es de 3.771,74 euros.
-* Salario bruto nada más entrar: Parte público tabla C1 = Salario Base + CD + CE + Productividad.
-* Aparte de las pagas extras se da productividad adicional en fin de año con respecto al dinero que quede y suele ser bastante decente, al margen de gratificaciones por trabajo excepcional.	
-</details>
-	
-<details>
-  <summary><strong>Ministerio de Cultura y Deporte</strong></summary>
-  								          
-Plaza Del Rey 1	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
 		
 <details>
   <summary><strong>Ministerio de Educación y Formación Profesional</strong></summary> 🐧 🐟 		
