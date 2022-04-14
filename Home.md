@@ -226,6 +226,9 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 </details>
 
+# Arturo Soria
+
+<
 # Centro
 
 <details>
