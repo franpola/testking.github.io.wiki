@@ -305,7 +305,7 @@ Calle Amador de los Ríos 7
 </details>
 			
 <details>
-  <summary><strong>Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
+  <summary><strong>Entrevista #7 7/4/20 10:00 - Ministerio para la Transición Ecológica y el Reto Demográfico🐧</strong></summary>
 			
 [Enlace a apuntes reunión](https://drive.google.com/drive/folders/1CCMvzVjXOWXwnsJe0AdnPfHEWGiwiHk2) | [Resumen](https://docs.google.com/document/d/1FSAnBQ2oQxkwb51MsxpRWRcomJjjSNjvmNm-2oVjlU8/edit?usp=drivesdk)
 #### Funciones
@@ -319,10 +319,14 @@ Calle Amador de los Ríos 7
      * Cisco, Checkpoint (clúster vpn), Fortinet, VoIP
      * Poco Linux y mucho Windows
      * *en redes seremos bienvenidos*
-* Trabajo mixto entre gestión y "cacharrear".
-      *No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
+     * ***+2 Trabajo mixto entre gestión y "cacharrear".*** 
+     * No hay trabajo de gestión puro, siempre acabarás "tocando" algo.
 #### Ubicación y transporte público
 * Nuevos Ministerios (plaza san juan de la cruz 10).
+* Distancia aproximada 3,2km 
+* Metro Nuevos Ministerios
+* Buses directos 27,147
+* ***+2 Tiempo aproximado 30-35 minutos***
 #### Niveles, Productividades y bufandas
 * Nivel de entrada 15
 * No hay especial dedicación de entrada, se da con el tiempo (unos meses si se trabaja bien, no se suele denegar). 
