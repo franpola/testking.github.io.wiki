@@ -323,17 +323,6 @@ Calle Alcalá 34
 </details>
 	
 <details>
-  <summary><strong>Ministerio de Justicia</strong></summary>
-								                 
-	
-[Información](https://drive.google.com/file/d/1OiLBZ2fY3W2BCY_x2MrJe35r0VM94-9r/view?usp=drivesdk)
-#### Funciones
-#### Ubicación y transporte público
-* Calle San Bernardo 45	
-#### Niveles, Productividades y bufandas
-</details>	
-
-<details>
   <summary><strong>Ministerio de Política Territorial</strong></summary>
 								          
 Paseo De la Castellana 3
@@ -363,12 +352,5 @@ José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodel
 #### Niveles, Productividades y bufandas
 </details>
 			
-<details>
-  <summary><strong>Ministerio del Interior</strong></summary>							                  
 
-#### Funciones
-#### Ubicación y transporte público
-Calle Amador de los Ríos 7
-#### Niveles, Productividades y bufandas
-</details>
 			
