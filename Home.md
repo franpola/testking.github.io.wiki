@@ -45,7 +45,14 @@ Paseo de la Castellana 162
 #### Ubicación y transporte público
 #### Niveles, Productividades y bufandas
 </details>
-
+<details>
+  <summary><strong>Ministerio de Industria, Comercio y Turismo</strong></summary>
+								
+Paseo de la Castellana 160
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas	
+</details>
 # Linea 9
 <details>
   <summary><strong>Entrevista #6 - 6/4/20 17:30 - Ministerio de Asuntos Exteriores, Unión Europea y Cooperación</strong></summary>
@@ -274,6 +281,35 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 * Bolsa, 8 (Desarrollo, Infraestructuras, Comunicaciones y Seguridad)
 * San Bernardo, 45 CAU
 </details>
+			
+<details>
+  <summary><strong>Cuestionario - Ministerio de Educación y Formación Profesional</strong></summary>		
+				
+Calle Alcalá 34	
+[Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas
+</details>
+	
+<details>
+  <summary><strong>Ministerio de Política Territorial</strong></summary>
+								          
+Paseo De la Castellana 3
+[Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
+Servicios Centrales y delegaciones y subdelegaciones de Gobierno
+#### Funciones
+* Mayoritariamente trabajo de gestión, poco trabajo técnico
+* gestionar/coordinar/planificar 
+* Comunicaciones/sistemas/Cau externalizado
+#### Ubicación y transporte público
+José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)
+#### Niveles, Productividades y bufandas
+* Nivel de entrada 16
+* promoción a niveles superiores (indican como ejemplo la promo anterior)	
+* Productividad de 250€ (no es inmediato, sobre un par de meses)
+* 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
+</details>
 <details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
@@ -301,46 +337,7 @@ Paseo De la Castellana 109
 #### Funciones
 #### Ubicación y transporte público
 #### Niveles, Productividades y bufandas
-</details>	
-
-<details>
-  <summary><strong>Ministerio de Industria, Comercio y Turismo</strong></summary>
-								
-Paseo de la Castellana 160
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas	
 </details>
-		
-<details>
-  <summary><strong>Ministerio de Educación y Formación Profesional</strong></summary> 🐧 🐟 		
-				
-Calle Alcalá 34	
-[Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
-	
-<details>
-  <summary><strong>Ministerio de Política Territorial</strong></summary>
-								          
-Paseo De la Castellana 3
-[Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
-Servicios Centrales y delegaciones y subdelegaciones de Gobierno
-#### Funciones
-* Mayoritariamente trabajo de gestión, poco trabajo técnico
-* gestionar/coordinar/planificar 
-* Comunicaciones/sistemas/Cau externalizado
-#### Ubicación y transporte público
-José Marañon 12 y Paseo de la Castellana,3 (habrá cambio temporal por remodelación de las instalaciones)
-#### Niveles, Productividades y bufandas
-* Nivel de entrada 16
-* promoción a niveles superiores (indican como ejemplo la promo anterior)	
-* Productividad de 250€ (no es inmediato, sobre un par de meses)
-* 2 o 3 bufandas (pudiera ser como la cuantía de un mes más o menos, pero es variable)
-</details>
-
 
 		
 <details>
