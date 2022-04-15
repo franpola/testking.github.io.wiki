@@ -291,9 +291,10 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 [Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
 </details>
-	
+
+# Colon	
 <details>
-  <summary><strong>Ministerio de Política Territorial</strong></summary>
+  <summary><strong>Entrevista #11 - 8/4/20 10:30 - Ministerio de Política Territorial</strong></summary>
 								          
 Paseo De la Castellana 3
 [Resumen 1](https://docs.google.com/document/d/1kR-0wkthXq2-LxLOWceo_bPogn-mM8V4tKk3e9eKtZw/edit?usp=sharing) | [Resumen 2](https://docs.google.com/document/d/1QJVZU0sJ8qUg1KvuBjUi8LquFfZf4ED7zAnx3GmnW9s/edit?usp=sharing)
@@ -330,24 +331,7 @@ Paseo de la Infanta Isabel 1
 </details>
 
 		
-<details>
-  <summary><strong>Ministerio de Defensa</strong></summary>
-								
-Paseo De la Castellana 109
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-</details>
 
-		
-<details>
-  <summary><strong>Ministerio de Universidades</strong></summary>
-
-#### Funciones
-#### Ubicación y transporte público
-* Paseo de la Castellana 16
-#### Niveles, Productividades y bufandas
-</details>
-			
+	
 
 			
