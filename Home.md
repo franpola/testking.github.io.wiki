@@ -1,13 +1,10 @@
 # Barrio del Pilar
 <details>
   <summary><strong>Entrevista #9 - 7/4/20 17:00 - IMSERSO</strong></summary>
+<br \>
 								
-SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBUS/view?usp=sharing) | [Audio](https://drive.google.com/file/d/1aVhuXYLIFrpiR4ppCZ-M_U3rZOd1bM0U/view?usp=sharing)
-#### Funciones
-#### Ubicación y transporte público
 * AVDA. DE LA ILUSTRACIÓN, S/N
 * Metro Barrio del Pilar
-#### Niveles, Productividades y bufandas
 </details>
 
 <details> 
@@ -23,13 +20,9 @@ SGTIC [Resumen](https://drive.google.com/file/d/1faYVWYJuXUin3K8vqMg3CrkZg-QQiBU
 
 <details> 
 <summary><strong>Entrevista #3 - 4/4/2020 17:00 -  Ministerio de Hacienda y Función Pública - IGAE</strong></summary>
+<br \>
 
-[Notas](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
-
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
-
+[Resumen](https://docs.google.com/document/d/1VyP4CSSpTDdbEle3Q2Nxk51Lz-1Nbyxm/edit?usp=sharing&ouid=113522589589695841092&rtpof=true&sd=true)
 </details>
 
 # Cuzco
@@ -259,7 +252,7 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 
 # Centro
 <details> 
-<summary><strong>Entrevista #2 - 1/4/2020 17:00 -  Ministerio de Hacienda y Función Pública - STIC</strong></summary>
+<summary><strong>Entrevista #2 - 1/4/2020 17:00 -  Ministerio de Hacienda y Función Pública - SGTIC</strong></summary>
 
 [Notas](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
 
@@ -275,7 +268,12 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 * Ubicación: C/ Alberto Bosch, 16
 
 </details>
-
+<details>
+<summary><strong>Entrevista #10 - 8/4/2020 09:00 -  Ministerio de Justicia - Abogacía del Estado</strong></summary>
+ <br \>
+* Bolsa, 8 (Desarrollo, Infraestructuras, Comunicaciones y Seguridad)
+* San Bernardo, 45 CAU
+</details>
 <details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
 
