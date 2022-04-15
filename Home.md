@@ -285,12 +285,11 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 			
 <details>
   <summary><strong>Cuestionario - Ministerio de Educación y Formación Profesional</strong></summary>		
-				
-Calle Alcalá 34	
+<br \>
+
+* Calle Alcalá 34	
+
 [Notas](https://drive.google.com/drive/folders/15msQmwYW7er2Xg9RGAJfZS_AZgR0sn_y)	
-#### Funciones
-#### Ubicación y transporte público
-#### Niveles, Productividades y bufandas
 </details>
 	
 <details>
