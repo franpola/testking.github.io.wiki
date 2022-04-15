@@ -242,11 +242,23 @@ Seguimos las instrucciones al respecto de la Resolución de fecha 28 de febrero 
 # Arturo Soria
 
 <details>
-  <summary><strong>Ministerio de Interior - DGT</strong></summary>
+  <summary><strong>Entrevista #5 - 5/5/20 18:00 - Ministerio de Interior - DGT</strong></summary>
+ 
+ * Calle Josefa Valcárcel 28
+  * Bus: 70 - Parada(228) Arturo Soria - Josefa Valcárcel
+</details>
 
+# Centro
+<details> 
+<summary><strong>Entrevista #2 - 1/4/2020 17:00 -  Ministerio de Hacienda y Función Pública - STIC</strong></summary>
+
+[Notas](https://drive.google.com/drive/folders/1Vx-D3rsusXzutc9Mn1fN3Oy2Hh6hAcKc)
+
+#### Funciones
+#### Ubicación y transporte público
+#### Niveles, Productividades y bufandas
 
 </details>
-# Centro
 
 <details>
   <summary><strong>Ministerio de Sanidad</strong></summary>
