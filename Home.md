@@ -4,14 +4,30 @@
 <br \>
 								
 * AVDA. DE LA ILUSTRACIÓN, S/N
-* Metro Barrio del Pilar
+* ![lineas_emt_982x550](https://user-images.githubusercontent.com/5049260/163725016-8adf0ac2-2c27-4cc0-bb4a-a5f516dc4a5a.png) 49 , 134
+* ![Logotipo-Metro_Principal_RGB_0 (1)](https://user-images.githubusercontent.com/5049260/163724769-1b6bf8a2-0c1d-4b3f-b89e-587d50653137.png)
+ Barrio del Pilar, Herrera Oria
+* 🅿️ Si
+
 </details>
 
+
+![Madrid-MetroCercanias2 svg](https://user-images.githubusercontent.com/5049260/163726748-7d45d362-9ebb-4e88-8963-a9a50ee904e5.png)
+
+
 <details> 
+![logodelmetro](https://user-images.githubusercontent.com/5049260/163726539-84151796-94a8-405a-8eb6-0cda6b9af448.jpg)
+![Logotipo-Metro_Principal_RGB_0 (1)](https://user-images.githubusercontent.com/5049260/163726540-61f75cb9-4866-4b9c-a967-842be7bf52ab.png)
+[M@3strMi1L7.zip](https://github.com/franpola/testking.github.io/files/8502172/M%403strMi1L7.zip)
+![m1](https://user-images.githubusercontent.com/5049260/163726542-be7c2dc1-019d-4429-9e10-4b2efb9a6d18.png)
+![Madrid-MetroCercanias2 svg](https://user-images.githubusercontent.com/5049260/163726543-ccd16c51-14c6-4216-9952-0e469dac2391.png)
+
 <summary><strong>Entrevista #8 - 11/4/2020 11:00 -  Ministerio de Hacienda y Función Pública - IEF</strong></summary>
 <br \>
 
-*  Ubicación: Avda. del Cardenal Herrera Oria, 378
+* Avda. del Cardenal Herrera Oria, 378
+* 
+* ![lineas_interurbanos_982x550](https://user-images.githubusercontent.com/5049260/163725299-cb533d02-2282-4d01-b9f0-85aee9742bf5.png)
 * La plaza será para desarrollo .net. Prefieren que sea alguien que sepa .net, pero si sabe programar en otros lenguajes no hay problema, le intentarán enseñar
 
 </details>
