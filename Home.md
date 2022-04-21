@@ -1,26 +1,14 @@
 # Barrio del Pilar
 
 <details>
-     <summary>hola que tal</summary>
-
-</details>
-
-
-<details>
   <summary><strong>Entrevista #9 - 7/4/20 17:00 - IMSERSO</strong></summary>
 <br \>
 								
 * AVDA. DE LA ILUSTRACIÓN, S/N
-* ![lineas_emt_982x550](https://user-images.githubusercontent.com/5049260/163725016-8adf0ac2-2c27-4cc0-bb4a-a5f516dc4a5a.png) 49 , 134
-* ![Logotipo-Metro_Principal_RGB_0 (1)](https://user-images.githubusercontent.com/5049260/163724769-1b6bf8a2-0c1d-4b3f-b89e-587d50653137.png)
  Barrio del Pilar, Herrera Oria
 * 🅿️ Si
 
 </details>
-
-
-![Madrid-MetroCercanias2 svg](https://user-images.githubusercontent.com/5049260/163726748-7d45d362-9ebb-4e88-8963-a9a50ee904e5.png)
-
 
 <details> 
 ![logodelmetro](https://user-images.githubusercontent.com/5049260/163726539-84151796-94a8-405a-8eb6-0cda6b9af448.jpg)
