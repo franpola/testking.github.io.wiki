@@ -48,4 +48,4 @@ Tema 24. Actos de comunicación a las partes y otros intervinientes en el proces
 
 Tema 25. El Registro Civil. Organización actual de los Registros Civiles en España. Funcionarios encargados de los mismos. Libros y Secciones del Registro. Libros auxiliares. Actas del Registro. Inscripciones de nacimiento, matrimonio y defunción. Inscripción de tutelas y representaciones legales. Nacionalidad y vecindad civil. Certificaciones. Expedientes del Registro Civil. 
 
-Tema 26. Conceptos de archivo judicial y de documentación judicial en relación con la legislación vigente en materia de archivos judiciales. Formas de remisión de documentación judicial y relaciones documentales. Nuevas tecnologías en los archivos judiciales de gestión. Las juntas de expurgo de la documentación judicial. cve
+Tema 26. Conceptos de archivo judicial y de documentación judicial en relación con la legislación vigente en materia de archivos judiciales. Formas de remisión de documentación judicial y relaciones documentales. Nuevas tecnologías en los archivos judiciales de gestión. Las juntas de expurgo de la documentación judicial. 
