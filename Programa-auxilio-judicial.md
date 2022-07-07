@@ -54,17 +54,17 @@ Tema 26. Conceptos de archivo judicial y de documentación judicial en relación
 ***
 ## Abreviaturas
 
-| Abreviatura  | Nombre  | Referencia  |  
-|---|---|---|
-|**CE** | Constitución Española,   _de 27 de diciembre de 1978_ |   |   
-| **EOMF**  |  Estatuto Orgánico del Ministerio Fiscal | (Ley 50/1981, de 30 de diciembre)  |   
-| **LBRL**  | Ley de Bases del Régimen Local  | (Ley 7/1985, de 2 de abril)  |   
-| **LC**  | Ley Concursal  | (Ley 22/2003, de 9 de julio) |
-|  **LEC** | Ley de Enjuiciamiento Civil   |  (Ley 1/2000, de 7 de enero) | 
-| **LECRIM** | Ley de Enjuiciamiento Criminal | (RD 14 de Septiembre de 1882)
+| Abreviatura  | Nombre  | Referencia  | Importante |
+|---|---|---|---|
+|**CE** | Constitución Española,   _de 27 de diciembre de 1978_ |   | Si  |
+| **EOMF**  |  Estatuto Orgánico del Ministerio Fiscal | (Ley 50/1981, de 30 de diciembre)  |   |
+| **LBRL**  | Ley de Bases del Régimen Local  | (Ley 7/1985, de 2 de abril)  |   |
+| **LC**  | Ley Concursal  | (Ley 22/2003, de 9 de julio) | |
+|  **LEC** | Ley de Enjuiciamiento Civil   |  (Ley 1/2000, de 7 de enero) | Si |
+| **LECRIM** | Ley de Enjuiciamiento Criminal | (RD 14 de Septiembre de 1882) | Si |
 | **LJCA**  | Ley Reguladora de la Jurisdicción Contencioso-Administrativa   | (Ley 29/1998, de 13 de julio)  | 
-| **LJV**  | Ley de la Jurisdicción Voluntaria   | (Ley 15/2015, de 2 de julio)  | 
-| **LOPJ**  | Ley Orgánica del Poder Judicial   |  (LO 6/1985, de 1 de julio) | 
+| **LJV**  | Ley de la Jurisdicción Voluntaria   | (Ley 15/2015, de 2 de julio)  | | 
+| **LOPJ**  | Ley Orgánica del Poder Judicial   |  (LO 6/1985, de 1 de julio) | Si |
 | **LORHC**  | Ley Orgánica Reguladora del procedimiento de Habeas Corpus  | (LO 6/1984, de 24 de mayo)  |  
 | **LORPM**  | Ley Orgánica Reguladora de la Responsabilidad Penal de los Menores  | (LO 5/2000, de 12 de enero)  |  
 | **LOTC**  | Ley Orgánica Reguladora del Tribunal Constitucional | (LO 2/1979, de 3 de octubre)  |  
@@ -73,3 +73,4 @@ Tema 26. Conceptos de archivo judicial y de documentación judicial en relación
 | **LRJS**  |  Ley de Régimen Jurídico del Sector Público | (Ley 40/2015, de 1 de octubre)  |  
 | **ROS**  | Reglamento Orgánico del Cuerpo de Secretarios Judiciales   | (RD 1608/2005, de 30 de diciembre)  |  
 | **RRC**  | Reglamento del Registro Civil  | (Decreto de 14 de noviembre de 1958)  | 
+| **LOIEMH**  | Ley Orgánica para la igualdad efectiva de mujeres y hombres. | (LO 3/2007, de 22 de marzo, )  | 
