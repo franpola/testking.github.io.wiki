@@ -1,6 +1,6 @@
-## Table of Contents
+## Indice de contenidos
 
-- [[Inicio]]
+- [[Home]]
 - [[Getting Started]]
 
 ## Architecture
