@@ -1,7 +1,7 @@
 ## Indice de contenidos
 
 - [[Home]]
-- [[Getting Started]]
+- [[Antes de empezar]]
 
 ## Architecture
 
