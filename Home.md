@@ -3,7 +3,8 @@ El objetivo de este proyecto es documentar las tareas y responsabilidades del de
 Como punto de partida se usará el rol de las tareas a realizar por un Tecnico Auxililar de Informatica, que resumidamente son:
 
 1.  Administración del Directorio Activo
-2.  Soporte a usuarios
-3.  Gestión de Incidencias y Solicitudes mediante herramienta de Ticketing.
+2.  Administración de Microsoft Exchange
+3.  Soporte a usuarios
+4.  Gestión de Incidencias y Solicitudes mediante herramienta de Ticketing.
 
 
