@@ -1,6 +1,6 @@
 ## Indice de contenidos
 
-- [[Home]]
+- [[Inicio]]
 - [[Antes de empezar]]
 
 ## Architecture
