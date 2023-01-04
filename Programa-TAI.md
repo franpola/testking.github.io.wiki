@@ -1,13 +1,24 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg/300px-Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg.png)
 # Programa Oposición TAI
-# Temas Bloque 1
-<details>
- <summary>Organización  del Estado  y  Administración electrónica </summary>
+# Bloque 1 _ Organización  del Estado  y  Administración electrónica 
 
-1. La  Constitución  Española  de  1978. 
- Derechos  y  deberes  fundamentales.
- Su  garantía  y  suspensión.  La  Jefatura  del  Estado. 
- La  Corona.  Funciones constitucionales  del Rey.
+`1. La  Constitución  Española  de  1978. Derechos  y  deberes  fundamentales. Su  garantía  y  suspensión.  La  Jefatura  del  Estado. La  Corona.  Funciones constitucionales  del Rey.`
+
+`Examen 2016` 
+
+En relación a la suspensión de los derechos y libertades: 
+ 
+Se preguntó **cómo se declara un estado de sitio** según la Constitucion.  _La respuesta viene en el artículo 116.3._   
+Conviene pues, también repasar y conocer como se declara un estado de excepcion y uno de alarma, que tipo de ley los regula, situacion del Gobierno en ese tipo de situaciones y el resto de aspectos relacionados. 
+
+En relacion al Título Preliminar
+
+Es una pregunta sobre el artículo 1 punto 1. sobre como se constituye el Estado Español, la respuesta es en un estado social y democratico de Derecho, aunque no hay que olvidarse de el resto del artículo , en quien reside la soberania nacional y la forma politica del Estado. Conviene ir metiendo en un mazo de anki los articulos mas relevantes que vayais viendo y repetiroslo hasta la saciedad. 
+
+En relacion a los derechos fundamentales.
+
+Se pregunta cual de las cuatro opciones no es un derecho fundamental. Además de conocer los 15 articulos que los detallan , tampoco está de mas saber las "trampas" que utilizan para hacerte pensar que por ejemplo la vivienda es uno de ellos lo cual es erroneo ya que segun indica el articulo 49 los españoles tienen derecho a disfrutar de una vivienda digna y adecuada", si fuera un derecho fundamental nadie viviría en la calle cosa que desgraciadamente no es asi. Otra trampa también es poner como opcion la salud como derecho fundamental , que no lo es.
+
 [PDF Tema1](https://drive.google.com/file/d/1YCtpTJODoKxTE_K_VASxwSJcSxVupJT7/view?usp=sharing "Temario de E.Rodriguez") | [Test](https://drive.google.com/file/d/1OYHe7N2Z74eKJCMUDd4IUjK0IADo1lzl/view?usp=sharing)
  2. Las  Cortes  Generales.  Atribuciones  del  Congreso  de 
  los  Diputados  y  del Senado.  El  Tribunal  Constitucional. 
