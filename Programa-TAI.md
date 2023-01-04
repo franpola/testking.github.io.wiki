@@ -4,7 +4,7 @@
 
 `1. La  Constitución  Española  de  1978. Derechos  y  deberes  fundamentales. Su  garantía  y  suspensión.  La  Jefatura  del  Estado. La  Corona.  Funciones constitucionales  del Rey.`
 
-`Examen 2016` 
+`Notas al Examen de 2016` 
 
 En relación a la suspensión de los derechos y libertades: 
  
