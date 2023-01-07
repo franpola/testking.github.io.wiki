@@ -1,8 +1,8 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg/300px-Logotipo_de_la_Administraci%C3%B3n_General_del_Estado.svg.png)
 # Programa Oposición TAI
-# Bloque 1 _ Organización  del Estado  y  Administración electrónica 
+# Bloque 1 - Organización  del Estado  y  Administración electrónica 
 
-`1. La  Constitución  Española  de  1978. Derechos  y  deberes  fundamentales. Su  garantía  y  suspensión.  La  Jefatura  del  Estado. La  Corona.  Funciones constitucionales  del Rey.`
+`Tema 1. La  Constitución  Española  de  1978. Derechos  y  deberes  fundamentales. Su  garantía  y  suspensión.  La  Jefatura  del  Estado. La  Corona.  Funciones constitucionales  del Rey.`
 
 `Notas al Examen de 2016` 
 
@@ -19,10 +19,16 @@ En relacion a los derechos fundamentales.
 
 Se pregunta cual de las cuatro opciones no es un derecho fundamental. Además de conocer los 15 articulos que los detallan , tampoco está de mas saber las "trampas" que utilizan para hacerte pensar que por ejemplo la vivienda es uno de ellos lo cual es erroneo ya que segun indica el articulo 49 los españoles tienen derecho a disfrutar de una vivienda digna y adecuada", si fuera un derecho fundamental nadie viviría en la calle cosa que desgraciadamente no es asi. Otra trampa también es poner como opcion la salud como derecho fundamental , que no lo es.
 
-[PDF Tema1](https://drive.google.com/file/d/1YCtpTJODoKxTE_K_VASxwSJcSxVupJT7/view?usp=sharing "Temario de E.Rodriguez") | [Test](https://drive.google.com/file/d/1OYHe7N2Z74eKJCMUDd4IUjK0IADo1lzl/view?usp=sharing)
- 2. Las  Cortes  Generales.  Atribuciones  del  Congreso  de 
- los  Diputados  y  del Senado.  El  Tribunal  Constitucional. 
- Composición  y  atribuciones.  El  Defensor del Pueblo.
+Examen 2017
+
+
+
+ 2. Las  Cortes  Generales.  Atribuciones  del  Congreso  de  los  Diputados  y  del Senado.  El  Tribunal  Constitucional.  Composición  y  atribuciones.  El  Defensor del Pueblo.
+
+Preguntas en el examen de:
+
+2017: 1, 
+
 [PDF Tema2](https://drive.google.com/file/d/18iORV7JdGnTiD29TOwWsrkgVxq60slAM/view?usp=sharing "Temario de E.Rodriguez") | [Test](https://drive.google.com/file/d/1fdXyyua3jLmvpBCH2O-xIDpdVe5VW3bR/view?usp=sharing)
  3. El  Gobierno.  Su  composición.  Nombramiento  y  cese. 
  Las  funciones  del Gobierno.  Relaciones  entre  el Gobierno
