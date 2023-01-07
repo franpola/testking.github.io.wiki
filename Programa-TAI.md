@@ -19,22 +19,28 @@ En relacion a los derechos fundamentales.
 
 Se pregunta cual de las cuatro opciones no es un derecho fundamental. Además de conocer los 15 articulos que los detallan , tampoco está de mas saber las "trampas" que utilizan para hacerte pensar que por ejemplo la vivienda es uno de ellos lo cual es erroneo ya que segun indica el articulo 49 los españoles tienen derecho a disfrutar de una vivienda digna y adecuada", si fuera un derecho fundamental nadie viviría en la calle cosa que desgraciadamente no es asi. Otra trampa también es poner como opcion la salud como derecho fundamental , que no lo es.
 
-Examen 2017
+|Examen|Número(s) de pregunta(s)|
+|------|---------|
+|2017 |   3 |
 
 
 
  2. Las  Cortes  Generales.  Atribuciones  del  Congreso  de  los  Diputados  y  del Senado.  El  Tribunal  Constitucional.  Composición  y  atribuciones.  El  Defensor del Pueblo.
 
-Preguntas en el examen de:
 
-2017: 1, 
+|Examen|Preguntas|
+|------|---------|
+|2017 |   1,2,4, |
 
-[PDF Tema2](https://drive.google.com/file/d/18iORV7JdGnTiD29TOwWsrkgVxq60slAM/view?usp=sharing "Temario de E.Rodriguez") | [Test](https://drive.google.com/file/d/1fdXyyua3jLmvpBCH2O-xIDpdVe5VW3bR/view?usp=sharing)
- 3. El  Gobierno.  Su  composición.  Nombramiento  y  cese. 
- Las  funciones  del Gobierno.  Relaciones  entre  el Gobierno
- y  las  Cortes Generales. [PDF Tema3](https://drive.google.com/file/d/18XL1AgknWJQj7aI3ZvNVmzJTW-kM8nvW/view?usp=sharing "Temario de E.Rodriguez") | [Test 1/3](https://drive.google.com/file/d/100MgJeg74qBeHCnXRE7MYTvtpW_h1l5u/view?usp=sharing) | [Test 2/3](https://drive.google.com/file/d/1fAHiA981y3bFHBpblj1ZZ9C29UJO1ZB2/view?usp=sharing) | [Test 3/3](https://drive.google.com/file/d/1auUQvj0TA-feOnWH_ZzEajPCUf4-zrMg/view?usp=sharing) | [Ley Gobierno 50/1997](https://mega.nz/file/3wQjXKyC#JgJJVEWSPdBTFklRDjeogd6OjEpwFOLV2l9JPubzcRU) | [Test Ley Gobierno](https://drive.google.com/file/d/1XYuydhg9sHbBvK8X2T52P36G3q1EibHY/view?usp=sharing)
 
- 4. El  Gobierno  Abierto.  Concepto  y  principios  informadores.  La  Ley 19/2013,  de  9  de  diciembre,  de  transparencia,  a cceso  a  la  información  pública  y buen gobierno.  El  Consejo  de  Transparencia  y  Buen  Gobierno: funciones.  La Agenda  2030  y  los Objetivos de  Desarrollo  Sostenible. [PDF Tema4](https://drive.google.com/file/d/1jeryOqIK0b7uIf_OfCtf6G7KuonQqGUx/view?usp=sharing) | [Test](https://drive.google.com/file/d/1LGimsWf0B7UUcnQDK0LrrdNa6NhSIA_W/view?usp=sharing) | [Ley Transparencia 19/2013](https://drive.google.com/file/d/1d5pDhmr-2ksyhS4qnCtstexVstGNHWF8/view?usp=sharing) | [Esquema Ley Transparencia](https://drive.google.com/file/d/1Y6kOcQfwYcixhqGzufg4pJJKJzMhzwr1/view?usp=sharing) | [Portal de Transparencia.Planes de Acción](https://transparencia.gob.es/transparencia/transparencia_Home/index/Gobierno-abierto/planes-accion.html)
+ 3. El  Gobierno.  Su  composición.  Nombramiento  y  cese. Las  funciones  del Gobierno.  Relaciones  entre  el Gobierno
+ y  las  Cortes Generales. 
+
+|Examen|Preguntas|
+|------|---------|
+|2017 |   5,6 |
+
+ 4. El  Gobierno  Abierto.  Concepto  y  principios  informadores.  La  Ley 19/2013,  de  9  de  diciembre,  de  transparencia,  a cceso  a  la  información  pública  y buen gobierno.  El  Consejo  de  Transparencia  y  Buen  Gobierno: funciones.  La Agenda  2030  y  los Objetivos de  Desarrollo  Sostenible. 
 
 5. La  Administración  Pública:  principios  constitucionales  informadores.La Administración  General del  Estado:  organización  y  personal  a  su servicio.  El texto  refundido  del  Estatuto  Básico  del  Empleo  Público  y  demás  normativa  de aplicación.  Las  Comunidades  Autónomas  y  la Administración  local:  regulación constitucional. [PDF Tema 5](https://drive.google.com/file/d/1BgouvsvB3daxd1AQdvhdd6_U19j9gdLA/view?usp=sharing) | [Test](https://drive.google.com/file/d/1nXd2El3NO_sqZIb0RRcxuvKYyyHyTTV3/view?usp=sharing)
 
