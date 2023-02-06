@@ -131,9 +131,7 @@ B. El 57
 C. 13.1  
 D. 13.2 Y 135  
 <details>
-    <summary>Respuesta</summary>
-
-  
+    <summary>Respuesta</summary>  
 D. 13.2 Y 135
 </details>
 
@@ -146,7 +144,7 @@ D Respecto de quienes contrajeren matrimonio contra la expresa prohibición del 
     <summary>Respuesta</summary>
 
   
-> Aquellas personas que teniendo derecho a la sucesión en el trono contrajeren matrimonio contra la expresa prohibición del Rey y de las Cortes Generales, quedarán excluidas en la sucesión a la Corona por sí y sus descendientes. Art. 57
+D Aquellas personas que teniendo derecho a la sucesión en el trono contrajeren matrimonio contra la expresa prohibición del Rey y de las Cortes Generales, quedarán excluidas en la sucesión a la Corona por sí y sus descendientes. Art. 57
 </details>
 
 ### 014. ¿Qué artículo abre el Título II de la Constitución española de 1978?  
@@ -155,10 +153,8 @@ b) El artículo 54.
 c) El artículo 57.  
 d) Ninguna de las otras respuestas es correcta.  
 <details>
-    <summary>Respuesta</summary>
-
-  
-D. 13.2 Y 135
+    <summary>Respuesta</summary>  
+d)
 </details>
 
 ### 015.¿Qué artículo abre el Título II de la Constitución española de 1978?
